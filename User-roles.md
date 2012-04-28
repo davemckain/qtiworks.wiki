@@ -1,3 +1,5 @@
+User roles/types identified so far
+
 # System Administrator ("Dave")
 * Same essential functionality as Instructor
 * "View as other user" functionality useful for debugging
