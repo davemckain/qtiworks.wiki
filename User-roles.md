@@ -4,7 +4,7 @@ User roles/types identified so far:
 * (I'm not totally keen on the name I've picked for this role, but it fits terminology used elsewhere!)
 * This type of user would be using the system for educational or administrative purposes and would have access to almost all of the system's (business) functionality.
 * Key goals include:
- * Upload own assessment, validate it, try it out, update its content (e.g. after validation/trying out), repeating as often as is required...
+ * Upload own assessment, validate it, try it out, update its content after validation/trying out), repeating this test/update cycle as often as is necessary
  * Perform basic content management on the assessments they upload. (We would allow users to upload and store as many assessments as they like. At the very least, assessments would have a name & title, which would be populated from the first QTI upload. Instructors could then change these metadata as they see fit. In future, we could add additional metadata for categorisation/organisation, and possibly the ability to allow assessments to be viewed by the public, or "shared" in a more specific way.)
  * "Deliver" any of their own assessments to candidates.
  * See candidate progress/results on own assessments deliveries.
