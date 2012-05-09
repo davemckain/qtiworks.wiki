@@ -1,7 +1,7 @@
 User roles/types identified so far:
 
 ## Instructor ("Sue Milne")
-* (I'm not totally keen on the name I've picked for this, but it fits terminology used elsewhere.)
+* (I'm not totally keen on the name I've picked for this role, but it fits terminology used elsewhere!)
 * This type of user would be using the system for educational or administrative purposes and would have access to almost all of the system's (business) functionality.
 * Key goals include:
  * Upload own assessment, validate it, try it out, update its content (e.g. after validation/trying out), repeating as often as is required...
