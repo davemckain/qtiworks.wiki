@@ -1,26 +1,37 @@
-User roles/types identified so far
-
-## System Administrator ("Dave")
-* Same essential functionality as Instructor
-* Additional "View as other user" functionality - useful for debugging
-* Extra admin functionality would be added later...
+User roles/types identified so far:
 
 ## Instructor ("Sue Milne")
-* Accesses full business functionality (e.g. upload/view/try assessment, view/try demo assessments, create assessment deliveries, do stuff with results, ...)
-* Self-registration of accounts. No admin approval required
-* Authentication: login form (login ID/password)
+* (I'm not totally keen on the name I've picked for this, but it fits terminology used elsewhere.)
+* This type of user would be using the system for educational or administrative purposes and would have access to almost all of the system's (business) functionality.
+* Key goals include:
+ * Upload own assessment, validate it, try it out, update its content (e.g. after validation/trying out), repeating as often as is required...
+ * Perform basic content management on the assessments they upload. (We would allow users to upload and store as many assessments as they like. At the very least, assessments would have a name & title, which would be populated from the first QTI upload. Instructors could then change these metadata as they see fit. In future, we could add additional metadata for categorisation/organisation, and possibly the ability to allow assessments to be viewed by the public, or "shared" in a more specific way.)
+ * "Deliver" any of their own assessments to candidates.
+ * See candidate progress/results on own assessments deliveries.
+ * (And do all of the above on the sample assessments and possibly... in future... assessments that other people have decided to "share" in some way)
+* This type of user would have to log in to access this system.
+ * Logging in would happen via a simple web form. 
+ * A username & password would be required.
+ * There needs to be a "sign up" form for obtaining an account. We need to decide whether to allow fully automated sign-up, or whether accounts must be first approved. (I plan to do off-line account creation until the system becomes more stable.)
 
-## Anonymous ("Random Surfer")
-* Provides partial functionality of system (e.g. view/try demo assessments)
-* Can create Instructor account at any time
-* May provide additional anon functionality later (e.g. upload/try my assessments) but probably makes sense to encourage people to create accounts.
+## System Administrator ("Dave")
+* This type of user has the same essential functionality as Instructor, but with some extras:
+ * "View as other Instructor" functionality is very useful for support & debugging
+ * Etc...
+* Since this is just a special type of Instructor, I plan to add a flag to the Instructor role's data, rather than having a totally separate role.
+
+## Public/Anonymous ("Random Surfer")
+* This role corresponds to a user who visits the QTI Works webapp but doesn't log in. Search engines would have this role when they visit.
+* I think we should give _partial_ system functionality to this role, such as:
+ * Browse sample/public assessments
+ * Try sample/public assessments
+* We _could_ additionally offer functionality for uploading, validating, then trying out a single assessment, in a similar vein to QTIEngine/MathAssessEngine. In this case, we'd probably continue to restrict the user to 1 assessment at a time, which would encourage them to set up an Instructor account.
 
 ## LTI Candidate ("Blackboard Student")
-* Only has access to attempt the assessment specified within the LTI launch data
-* White-listed access to resources within assessment (determined by CP manifest) in order to prevent candidate accessing QTI sources etc.
-* Candidate has no other access to system
-* NB: A single person may end up becoming more than one candidate within the system. This is not a bug!
+* This type of user corresponds to a candidate (i.e. student) doing an assessment via an LTI launch from an external tool.
+* The student will be given access _only_ to the attempt the assessment delivery specified by the LTI launch data.
+* The system will whitelist access to assessment resources such as images, CSS stylesheets etc. in order to prevent clever candidates attempting to access QTI source XML. (This will be determined by analysing the Content Packaging manifest.) 
+* NB: A single "real" candidate will end up represented by more than one candidate within the system by virtue of the way LTI works. This is not a bug!
 
-## Non-LTI Candidate
-* Similar to LTI candidate, but would be given access to a single assessment without going through LTI, probably with restricted functionality.
-* Do we actually need this?
+## Non-LTI Candidate ???
+Is there a requirement for doing non-LTI testing within the new system? I don't think we should consider this unless it is absolutely necessary.
