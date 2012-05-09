@@ -14,10 +14,11 @@ User roles/types identified so far:
  * A username & password would be required.
  * There needs to be a "sign up" form for obtaining an account. We need to decide whether to allow fully automated sign-up, or whether accounts must be first approved. (I plan to do off-line account creation until the system becomes more stable.)
 
-## System Administrator ("Dave")
+## Power User / System Administrator ("Dave", "Sue", "Niall", ...)
 * This type of user has the same essential functionality as Instructor, but with some extras:
  * "View as other Instructor" functionality is very useful for support & debugging
- * Etc...
+ * Access system information/statistics
+ * Perform LTI administration, such as registering a shared secret.
 * Since this is just a special type of Instructor, I plan to add a flag to the Instructor role's data, rather than having a totally separate role.
 
 ## Public/Anonymous ("Random Surfer")
