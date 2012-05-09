@@ -31,8 +31,8 @@ User roles/types identified so far:
 ## LTI Candidate ("Blackboard Student")
 * This type of user corresponds to a candidate (i.e. student) doing an assessment via an LTI launch from an external tool.
 * The student will be given access _only_ to the attempt the assessment delivery specified by the LTI launch data.
-* The system will whitelist access to assessment resources such as images, CSS stylesheets etc. in order to prevent clever candidates attempting to access QTI source XML. (This will be determined by analysing the Content Packaging manifest.) 
-* NB: A single "real" candidate will end up represented by more than one candidate within the system by virtue of the way LTI works. This is not a bug!
+* The system will whitelist access to secondary assessment resources such as objects/images and CSS stylesheets in order to prevent clever candidates attempting to gain access to the QTI source XML(s). (The whitelist will be determined by analysing the Content Packaging manifest.) 
+* NB: A single "real" person will end up represented as more than one candidate within the system by virtue of the way LTI works. This is not a bug!
 
 ## Non-LTI Candidate ???
 Is there a requirement for doing non-LTI testing within the new system? I don't think we should consider this unless it is absolutely necessary.
