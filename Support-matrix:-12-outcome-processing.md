@@ -1,0 +1,42 @@
+<table>
+  <tr>
+    <th>Class</th>
+    <th>Implementation Status</th>
+    <th>Implementation Notes</th>
+  </tr>
+  <tr>
+    <td>outcomeProcessing</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>outcomeRule</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>outcomeCondition</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>outcomeIf</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>outcomeElseIf</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>outcomeElse</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>exitTest</td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
