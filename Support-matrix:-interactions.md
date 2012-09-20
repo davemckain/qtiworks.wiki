@@ -7,17 +7,17 @@
     <th>Implementation Notes</th>
   </tr>
   <tr>
-    <td>__interaction__</td>
+    <td><i>interaction</i></td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td>__inlineInteraction__</td>
+    <td><i>inlineInteraction</i></td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td>__blockInteraction__</td>
+    <td><i>blockInteraction</i></td>
     <td></td>
     <td></td>
   </tr>
@@ -27,12 +27,12 @@
     <td></td>
   </tr>
   <tr>
-    <td>__choice__</td>
+    <td><i>choice</i></td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td>__associableChoice__</td>
+    <td><i>associableChoice</i></td>
     <td></td>
     <td></td>
   </tr>
@@ -92,7 +92,7 @@
     <td></td>
   </tr>
   <tr>
-    <td>__gapChoice__</td>
+    <td><i>gapChoice</i></td>
     <td></td>
     <td></td>
   </tr>
@@ -127,7 +127,7 @@
     <td></td>
   </tr>
   <tr>
-    <td>__stringInteraction__</td>
+    <td><i>stringInteraction</i></td>
     <td></td>
     <td></td>
   </tr>
@@ -162,7 +162,7 @@
     <th>Implementation Notes</th>
   </tr>
   <tr>
-    <td>__hotspot__</td>
+    <td><i>hotspot</i></td>
     <td></td>
     <td></td>
   </tr>
@@ -177,7 +177,7 @@
     <td></td>
   </tr>
   <tr>
-    <td>__graphicInteraction__</td>
+    <td><i>graphicInteraction</i></td>
     <td></td>
     <td></td>
   </tr>
