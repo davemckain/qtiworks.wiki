@@ -1,18 +1,72 @@
 ## Basic Classes
 
-* objectFlow-
-* inline
-* block
-* flow
-* inlineStatic
-* blockStatic
-* flowStatic
-* simpleInline
-* simpleBlock
-* atomicInline
-* atomicBlock
-* textRun
-
+<table>
+  <tr>
+    <th>Class</th>
+    <th>Implementation Status</th>
+    <th>Implementation Notes</th>
+  </tr>
+  <tr>
+    <td>objectFlow-</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>inline</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>block</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>flow</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>inlineStatic</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>blockStatic</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>flowStatic</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>simpleInline</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>simpleBlock</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>atomicInline</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>atomicBlock</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>textRun</td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
 
 
 ## XHTML
