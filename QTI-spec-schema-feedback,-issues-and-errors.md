@@ -1,7 +1,8 @@
-# Errors
+## Errors
+
 * The `value` class refers to an associated class called `ordinaryStatistic` that appears to have existed in QTI 2.0 but does not feature anywhere in QTI 2.1. This should probably be removed.
 
-# Other comments
+## Other comments
 
 * There is no way to control the formatting of `float` values when substituting in MathML. This is necessary if you need to display numbers or a certain number of figures or want to avoid `float`-related rounding errors. The `printedVariable` element provides a means for doing this elsewhere. It would be useful to have an expression that behaves exactly the same way as `printedVariable` but instead generates a `string` value. This could then be assigned to a variable and substituted inside MathML.
 * Authors generally don't understand how `float` is implemented and are making lots of mistakes because of this. For example, some authors have believes the `roundTo` expression is a means of formatting numbers, which it is not. All it is doing is picking another `float` satisfying the given criteria; this still has to be formatted if it's going to be shown to the candidate.
