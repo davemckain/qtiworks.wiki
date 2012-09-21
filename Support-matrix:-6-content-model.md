@@ -24,7 +24,7 @@
   <tr>
     <td>flow</td>
     <td></td>
-    <td></td>
+    <td>The `base` attribute is not implemented in JQTI+.</td>
   </tr>
   <tr>
     <td>inlineStatic</td>
