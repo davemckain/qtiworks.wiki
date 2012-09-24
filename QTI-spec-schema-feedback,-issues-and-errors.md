@@ -4,6 +4,10 @@
 * Similarly `mapping` refers to `categorizedStatistic`, which is not mentioned anywhere else.
 * The `float` and `stringInteraction` classes both define different attributes called `base`, which causes a clash.
 
+## Suggested spec alterations
+
+* The content of section 10.2 is now arguably in the wrong place.
+
 ## Other comments
 
 * There is no way to control the formatting of `float` values when substituting in MathML. This is necessary if you need to display numbers or a certain number of figures or want to avoid `float`-related rounding errors. The `printedVariable` element provides a means for doing this elsewhere. It would be useful to have an expression that behaves exactly the same way as `printedVariable` but instead generates a `string` value. This could then be assigned to a variable and substituted inside MathML.
