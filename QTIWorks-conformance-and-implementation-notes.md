@@ -63,3 +63,4 @@ All interactions are supported, though a few are not implemented (as far as deli
 * The `placeholderText` attribute of `stringInteraction` is never used in rendering.
 * The `textFormat` atribute of `extendedTextInteraction` is never used in rendering.
 * The new `minAssociates` attribute of `graphicAssocationInteraction` is not currently supported.
+* Neither `mediaInteraction` and `drawingInteraction` are supported at the rendering & deliver layer (i.e. within the `qtiworks-engine` code module) and there are currently no plans to implement these. Volunteers for adding functionality for these are welcome!
