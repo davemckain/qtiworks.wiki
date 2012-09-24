@@ -7,8 +7,8 @@ QTIWorks supports the delivery of single `assessmentItem`s, using the notion of 
 ## 5. Item Variables
 
 * QTIWorks supports all three classes of Item Variables.
-* All baseTypes and cardinalities are implemented. 
-** The base `qtiworks-jqtiplus` module implements the` file` type quite sparsely and fills in the details within the `qtiworks-engine` code module. If you are using JQTI+ for your own projects then you will need to do a bit of work to fill in these details to suit yourself.)
+* All combinations of `baseType` and `cardinality` are implemented. 
+ * The base `qtiworks-jqtiplus` module implements the` file` type quite sparsely and fills in the details within the `qtiworks-engine` code module. If you are using JQTI+ for your own projects then you will need to do a bit of work to fill in these details to suit yourself.)
 
 ### 5.1. Response Variables
 
