@@ -138,3 +138,11 @@ All data types are supported, with the exception is `string256` which is silentl
 ### 18. Accessible Portable Item Protocol
 
 This is not supported and we have no plans to add support for this for the time being. The model in `qtiworks-jqtiplus` should be rich enough to support this (at least in the sense of reflecting the spec and reading/writing XML), so a third party would be welcome to add support for this.
+
+# Results Reporting
+
+The model for this is largely complete but needs some further work.
+
+# Meta-data and Usage Data
+
+This is not supported and there are no plans to add support for this.
