@@ -1,8 +1,11 @@
-This document summarises QTIWorks' support for (and conformance of) the QTI 2.1 specification.
+This document summarises QTIWorks' support for (and conformance of) the QTI 2.1 specification. 
+It is currently written against Draft 13 (July 2012).
 
-It is currently written against Draft 13 (July 2012). The discussion below follows the chapters of the QTI 2.1 "Assessment Test, Section and Item Information Model" document, starting with chapter 4.
+## Assessment Test, Section and Item Information Model
 
-## 4. Items
+The discussion in this section follows the chapters of the QTI 2.1 "Assessment Test, Section and Item Information Model" document, starting with chapter 4.
+
+### 4. Items
 
 The `assessmentItem` class is fairly well implemented in QTIWorks right up to the level of rendering and delivery.
 
@@ -10,44 +13,44 @@ The `itemSessionControl` class is partly implemented in the base `qtiworks-jqtip
 
 QTIWorks supports the delivery of single `assessmentItem`s, using the notion of an _item delivery_ to configure aspects of the process, which features some concepts from the `itemSessionControl` class (normally only used in test delivery) as well as a number of other options.
 
-## 5. Item Variables
+### 5. Item Variables
 
 * QTIWorks supports all three classes of Item Variables.
 * All combinations of `baseType` and `cardinality` are implemented. 
    * The base `qtiworks-jqtiplus` module implements the` file` type quite sparsely and fills in the details within the `qtiworks-engine` code module. If you are using JQTI+ for your own projects then you will need to do a bit of work to fill in these details to suit yourself.)
 
-### 5.1. Response Variables
+#### 5.1. Response Variables
 
 This is all fully implemented. Note that `correctResponse` may not be useful in some types of questions.
 
-#### 5.1.1. Built-in Response Variables
+##### 5.1.1. Built-in Response Variables
 
 These are all supported.
 
 However note that the management of duration is currently not fully implemented in the QTIWorks engine.
 
-### 5.2. Outcome Variables
+#### 5.2. Outcome Variables
 
 Fully implemented with the following caveats and clarifications:
 
 * The `interpretation` and `longInterpretation` attributes are implemented but never used.
 * The word _positive_ in the context of `normalMaximum` is assumed to be strictly greater than zero, including the legal float value +0.
 
-## 6. Content Model
+### 6. Content Model
 
 This is fully implemented, subject to the following notes and clarifications:
 
 * The `base` attribute on the `flow` abstract class is supported but not used. This property is renamed as `baseUri` in the `qtiworks-jqtiplus` code module in order to avoid a clash with a property of the same name in the `stringInteraction` abstract class. Reading and writing of this property from XML prefixes this element to put it in the XML namespace.
 * The expansion of template variables in `param` is not currently implemented.
 
-### 6.3. MathML
+#### 6.3. MathML
 
 MathML is supported subject to the following notes:
 
 * The only validation performed on MathML is schema validation.
 * Rendering of content MathML is not currently supported. We will most likely use the simplest implementation, which is to perform a Content MathML to Presentation MathML transform. This works OK but provides no control over notations used. The results should be acceptable in UK contexts.
 
-### 6.4. Variable Content
+#### 6.4. Variable Content
 
 This is supported subject to the following notes:
 
@@ -55,11 +58,11 @@ This is supported subject to the following notes:
 * the `use` attribute on `rubricBlock` is not presently supported.
 * the current implementation of `printedVariable` is deficient and needs updated to support all format types and the new attributes added since draft 2.
 
-### 6.5. Formatting Items With Stylesheets
+#### 6.5. Formatting Items With Stylesheets
 
 The `stylesheet` class is implemented but only supported at item level as far as rendering goes. There are currently no plans to support it within individual blocks (e.g. `rubricBlock`)
 
-## 7. Interactions
+### 7. Interactions
 
 All interactions are supported, though a few are not implemented (as far as delivery and rendering goes) and many of the graphic ones have rather dated implementations. Further details:
 
@@ -81,41 +84,41 @@ All interactions are supported, though a few are not implemented (as far as deli
  * `matchInteraction`
  * `gapMatchInteraction`
 
-## 8. Response Processing
+### 8. Response Processing
 
 QTIWorks supports all aspects of response processing.
 
 All of the standard QTI 2.1 response processing templates listed in the spec are supported, and the original QTI 2.0 templates are also included for completeness. The information model is not amazingly clear on the use of `.xml` file extensions for templates, which has lead to confusion amongst authors, so we support both here. Note that the standard RP templates are _always_ loaded from an internal cache.
 
-## 9. Modal Feedback
+### 9. Modal Feedback
 
 This is supported and rendered acceptably.
 
-## 10. Item Templates
+### 10. Item Templates
 
 Template processing is supported in full, subject to the following notes:
 
 * `templateConstraint` currently runs up to 100 times before failing. There is no way to specify the number of times to run within the question, which some people felt would be useful.
 
-## 11. Tests
+### 11. Tests
 
 Development of tests is due to start in Q4 2012.
 
 The Java information model in `qtiworks-jqtiplus` supports most of the classes in the information model, with the excepption of `assessmentSectionRef`.
 
-## 12. Outcome Processing
+### 12. Outcome Processing
 
 This will be refactored completed during test development.
 
-## 13. Test-level Feedback
+### 13. Test-level Feedback
 
 As above.
 
-## 14. Pre-conditions and Branching
+### 14. Pre-conditions and Branching
 
 As above.
 
-## 15. Expressions
+### 15. Expressions
 
 All expressions (with the exception of those used in tests only) have been fully implemented, subject to the following notes and caveats:
 
@@ -124,14 +127,14 @@ All expressions (with the exception of those used in tests only) have been fully
 * The `definition` attribute of `customOperator` is never used. Registration of a new `customOperator` is done via the `JqtiExtensionPackage` Java class.
 * There are a number of corner-cases that the spec is not explicit on, especially in the case of arithmetic operators. The results in these situations are usually reasonable but perhaps not expected.
 
-## 16. Item and Test Fragments
+### 16. Item and Test Fragments
 
 The `include` class has never been implemented and we currently have no plans to support this.
 
-## 17. Basic Data Types
+### 17. Basic Data Types
 
 All data types are supported, with the exception is `string256` which is silently treated as a `string`. Care should be taken by clients using the `qtiworks-jqtiplus` model to ensure that `string256` is suitably limited if the results are going to be serialized to XML in order for it to be valid.
 
-## 18. Accessible Portable Item Protocol
+### 18. Accessible Portable Item Protocol
 
 This is not supported and we have no plans to add support for this for the time being. The model in `qtiworks-jqtiplus` should be rich enough to support this (at least in the sense of reflecting the spec and reading/writing XML), so a third party would be welcome to add support for this.
