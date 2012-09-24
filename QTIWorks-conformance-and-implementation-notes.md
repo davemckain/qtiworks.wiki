@@ -18,11 +18,11 @@ This is all fully implemented. Note that `correctResponse` may not be useful in 
 
 These are all supported.
 
-(!) However note that managing duration is currently not full implemented in the QTIWorks engine.
+However note that managing duration is currently not full implemented in the QTIWorks engine.
 
 ### 5.2. Outcome Variables
 
 Fully implemented with the following caveats:
 
-* The `interpration` and `longInterpretation` attributes are implemented but never used.
+* The `interpretation` and `longInterpretation` attributes are implemented but never used.
 * The word _positive_ in the context of `normalMaximum` is assumed to be strictly greater than zero, including the legal float value +0.
