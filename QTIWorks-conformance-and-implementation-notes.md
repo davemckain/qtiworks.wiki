@@ -1,3 +1,7 @@
+This document summarises QTIWorks' support for (and conformance of) the QTI 2.1 specification.
+
+It is currently written against Draft 13 (July 2012). The discussion below follows the chapters of the QTI 2.1 "Assessment Test, Section and Item Information Model" docuument, starting with chapter 4.
+
 ## 4. Items
 
 The `assessmentItem` class is fairly well implemented in QTIWorks right up to the level of rendering and delivery.
