@@ -1,6 +1,7 @@
 ## Errors
 
 * The `value` class refers to an associated class called `ordinaryStatistic` that appears to have existed in QTI 2.0 but does not feature anywhere in QTI 2.1. This should probably be removed.
+* Similarly `mapping` refers to `categorizedStatistic`, which is not mentioned anywhere else.
 * The `float` and `stringInteraction` classes both define different attributes called `base`, which causes a clash.
 
 ## Other comments
