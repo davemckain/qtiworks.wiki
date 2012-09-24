@@ -118,6 +118,7 @@ All expressions (with the exception of those used in tests only) have been fully
 * Expressions supporting `integerOrVariableRef` and friends need a bit more work to clarify what should happen if the resulting value does not satisfy the constraints stated. The specification is silent on this issue. Current plans for QTIWorks are to flag some kind of runtime warning, replace the illegal value with a legal default value and continue processing.
 * The "double-dotted" variable references described in the `variable` class were added to QTI 2.1 very late and are not yet supported.
 * The `definition` attribute of `customOperator` is never used. Registration of a new `customOperator` is done via the `JqtiExtensionPackage` Java class.
+* There are a number of corner-cases that the spec is not explicit on, especially in the case of arithmetic operators. The results in these situations are usually reasonable but perhaps not expected.
 
 ## 16. Item and Test Fragments
 
