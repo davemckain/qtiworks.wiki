@@ -61,3 +61,4 @@ All interactions are supported, though a few are not implemented (as far as deli
 
 * The `orientation` attribute is not implemented anywhere yet.
 * The `textFormat` atribute of `extendedTextInteraction` is never used in rendering.
+* The new `minAssociates` attribute of `graphicAssocationInteraction` is not currently supported.
