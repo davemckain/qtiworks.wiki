@@ -8,10 +8,12 @@
 
 * The content of section 10.2 is now arguably in the wrong place.
 
+
 ## Other comments
 
 * There is no way to control the formatting of `float` values when substituting in MathML. This is necessary if you need to display numbers or a certain number of figures or want to avoid `float`-related rounding errors. The `printedVariable` element provides a means for doing this elsewhere. It would be useful to have an expression that behaves exactly the same way as `printedVariable` but instead generates a `string` value. This could then be assigned to a variable and substituted inside MathML.
 * Authors generally don't understand how `float` is implemented and are making lots of mistakes because of this. For example, some authors have believes the `roundTo` expression is a means of formatting numbers, which it is not. All it is doing is picking another `float` satisfying the given criteria; this still has to be formatted if it's going to be shown to the candidate.
+* The `divide` operator explicitly says that NULL should be returned if the division yields the value infinity. Should the other arithmetic operators do the same in the cases of overflow?
 * There are a number of number-related conversion & overflow cases that should be clarified or at least mentioned, as many authors will be unaware of these concepts. For example, the range of integral `float`s is larger than the range of integers, and the expressions involving decimal places only work within the range of the `float` type.
 * A meta-comment to the above points is that it might have been useful to have an *exact* numeric type.
 * The collection of expressions for manipulating `string`s would benefit from being a bit richer. This would make templated language questions easier to produce.
