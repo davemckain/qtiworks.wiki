@@ -53,7 +53,7 @@ This is supported subject to the following notes:
 
 ### 6.5. Formatting Items With Stylesheets
 
-The `stylesheet` class is supported at item level only. There are currently no plans to support it within a `rubricBlock`.
+The `stylesheet` class is implemented but only supported at item level as far as rendering goes. There are currently no plans to support it within a `rubricBlock`.
 
 ## 7. Interactions
 
