@@ -60,5 +60,6 @@ The `stylesheet` class is supported at item level only. There are currently no p
 All interactions are supported, though a few are not implemented (as far as delivery and rendering goes) and many of the graphic ones have rather dated implementations. Further details:
 
 * The `orientation` attribute is not implemented anywhere yet.
+* The `placeholderText` attribute of `stringInteraction` is never used in rendering.
 * The `textFormat` atribute of `extendedTextInteraction` is never used in rendering.
 * The new `minAssociates` attribute of `graphicAssocationInteraction` is not currently supported.
