@@ -76,3 +76,41 @@ All interactions are supported, though a few are not implemented (as far as deli
 * The following interactions have rather dated rendering and could do with updating:
  * `matchInteraction`
  * `gapMatchInteraction`
+
+## 8. Response Processing
+
+QTIWorks supports all aspects of response processing.
+
+All of the standard QTI 2.1 response processing templates listed in the spec are supported, and the original QTI 2.0 templates are also included for completeness. The information model is not amazingly clear on the use of `.xml` file extensions for templates, which has lead to confusion amongst authors, so we support both here. Note that the standard RP templates are _always_ loaded from an internal cache.
+
+## 9. Modal Feedback
+
+This is supported and rendered acceptably.
+
+## 10. Item Templates
+
+Template processing is supported in full, subject to the following notes:
+
+* `templateConstraint` currently runs up to 100 times before failing. There is no way to specify the number of times to run within the question, which some people felt would be useful.
+
+## 11. Tests
+
+Development of tests is due to start in Q4 2012.
+
+The Java information model in `qtiworks-jqtiplus` supports most of the classes in the information model, with the excepption of `assessmentSectionRef`.
+
+## 12. Outcome Processing
+
+This will be refactored completed during test development.
+
+## 13. Test-level Feedback
+
+As above.
+
+## 14. Pre-conditions and Branching
+
+As above.
+
+## 15. Expressions
+
+WRITE THIS!
