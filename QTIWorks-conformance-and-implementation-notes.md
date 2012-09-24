@@ -20,7 +20,7 @@ This is all fully implemented. Note that `correctResponse` may not be useful in 
 
 These are all supported.
 
-However note that managing duration is currently not full implemented in the QTIWorks engine.
+However note that the management of duration is currently not fully implemented in the QTIWorks engine.
 
 ### 5.2. Outcome Variables
 
@@ -54,3 +54,10 @@ This is supported subject to the following notes:
 ### 6.5. Formatting Items With Stylesheets
 
 The `stylesheet` class is supported at item level only. There are currently no plans to support it within a `rubricBlock`.
+
+## 7. Interactions
+
+All interactions are supported, though a few are not implemented (as far as delivery and rendering goes) and many of the graphic ones have rather dated implementations. Further details:
+
+* The `orientation` attribute is not implemented anywhere yet.
+* The `textFormat` atribute of `extendedTextInteraction` is never used in rendering.
