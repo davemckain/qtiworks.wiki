@@ -123,3 +123,11 @@ All expressions (with the exception of those used in tests only) have been fully
 ## 16. Item and Test Fragments
 
 The `include` class has never been implemented and we currently have no plans to support this.
+
+## 17. Basic Data Types
+
+All data types are supported, with the exception is `string256` which is silently treated as a `string`. Care should be taken by clients using the `qtiworks-jqtiplus` model to ensure that `string256` is suitably limited if the results are going to be serialized to XML in order for it to be valid.
+
+## 18. Accessible Portable Item Protocol
+
+This is not supported and we have no plans to add support for this for the time being. The model in `qtiworks-jqtiplus` should be rich enough to support this (at least in the sense of reflecting the spec and reading/writing XML), so a third party would be welcome to add support for this.
