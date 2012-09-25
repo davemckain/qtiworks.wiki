@@ -140,14 +140,16 @@ All data types are supported, with the exception of `string256` which is silentl
 
 This is not supported and we have no plans to add support for this for the time being. The model in `qtiworks-jqtiplus` should be rich enough to support this (at least in the sense of reflecting the spec and reading/writing XML), so a third party would be welcome to add support for this.
 
-# Results Reporting
+## Results Reporting
 
 The model for this is largely complete but needs some further work.
 
-# Meta-data and Usage Data
+## Meta-data and Usage Data
 
 This is not supported and there are no plans to add support for this.
 
-# Extensions
+## Extensions
 
-QTIWorks includes a full implementation of the MathAssess extensions. The base `qtiworks-jqtiplus` code module includes an API for writing and registering your own exceptions, though this API is subject to change.
+QTIWorks includes a full implementation of the MathAssess extensions, implemented by the `qtiworks-mathassess` code module and the helper module `qtiworks-mathassess-glue`. 
+
+The base `qtiworks-jqtiplus` code module includes an API for third parties to write and register their own exceptions. This API is currently subject to change but is reasonably simple.
