@@ -134,7 +134,7 @@ The `include` class has never been implemented and we currently have no plans to
 
 ### 17. Basic Data Types
 
-All data types are supported, with the exception is `string256` which is silently treated as a `string`. Care should be taken by clients using the `qtiworks-jqtiplus` model to ensure that `string256` is suitably limited if the results are going to be serialized to XML in order for it to be valid.
+All data types are supported, with the exception of `string256` which is silently treated as a `string`. Care should be taken by clients using the `qtiworks-jqtiplus` model to ensure that `string256` is suitably limited if the results are going to be serialized to XML in order for it to be valid.
 
 ### 18. Accessible Portable Item Protocol
 
