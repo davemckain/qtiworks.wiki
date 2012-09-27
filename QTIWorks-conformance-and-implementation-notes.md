@@ -123,7 +123,7 @@ As above.
 
 All expressions (with the exception of those used in tests only) have been fully implemented, subject to the following general notes and caveats:
 
-* Expressions supporting `integerOrVariableRef` and friends need a bit more work to clarify what should happen if the resulting value does not satisfy the constraints stated. The specification is silent on this issue. Current plans for QTIWorks are to flag some kind of runtime warning, replace the illegal value with a legal default value and continue processing.
+* Expressions supporting `integerOrVariableRef` and friends need a bit more work to clarify what should happen if the resulting value does not satisfy the constraints stated. The specification is silent on this issue. See below for further notes on how QTIWorks has implemented each of these.
 * The "double-dotted" variable references described in the `variable` class were added to QTI 2.1 very late and are not yet supported.
 * The `definition` attribute of `customOperator` is never used. Registration of a new `customOperator` is done via the `JqtiExtensionPackage` Java class.
 * There are a number of corner-cases that the spec is not explicit on, especially in the case of arithmetic operators. The results in these situations are usually reasonable but perhaps not expected.
@@ -131,7 +131,10 @@ All expressions (with the exception of those used in tests only) have been fully
 Further notes on specific expressions:
 
 * `anyN`: If either `min` or `max` is a variable reference that evaluates to NULL, then any NULLs are replaced with the integer 0 and a runtime warning will be recorded.
+* `randomInteger`: If `min` is a variable reference that evaluates to NULL then it will be replaced with 0 and a runtime warning will be recorded. Likewise, if `max` evaluates to NULL then it is replaced with the resulting value of `min` plus 1; if `step` evaluates to NULL then it is replaced with 1.
 * `index`: If `n` is a variable reference and evaluates to NULL or an integer outside the bounds of the container, then NULL is returned.
+* `repeat`: If `numberRepeats` is a variable reference that evaluates to NULL or an integer less than 1, then NULL is returned.
+* `equalRounded`: If `figures` is a variable reference that evaluates to NULL or an integer outside the constraints of the `roundingMode`, then NULL is returned.
 
 ### 16. Item and Test Fragments
 
