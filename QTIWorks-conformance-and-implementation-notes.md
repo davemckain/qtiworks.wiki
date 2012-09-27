@@ -137,6 +137,7 @@ Further notes on specific expressions:
 * `repeat`: If `numberRepeats` is a variable reference that evaluates to NULL or an integer less than 1, then NULL is returned.
 * `equal`: If either tolerance value is a variable reference that evaluates to NULL or a non-positive number, then NULL is returned.
 * `equalRounded` & `roundTo`: If `figures` is a variable reference that evaluates to NULL or an integer outside the constraints of the `roundingMode`, then NULL is returned.
+* `patternMatch`: If `pattern` is a variable reference that evaluates to NULL then NULL is returned.
 
 ### 16. Item and Test Fragments
 
