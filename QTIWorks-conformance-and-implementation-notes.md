@@ -130,7 +130,7 @@ All expressions (with the exception of those used in tests only) have been fully
 
 Further notes on specific expressions:
 
-* `anyN`: If either `min` or `max` is a variable reference that evaluates to NULL, then they are replaced by the integer 0.
+* `anyN`: If either `min` or `max` is a variable reference that evaluates to NULL, then any NULLs are replaced with the integer 0 and a runtime warning will be recorded.
 * `index`: If `n` is a variable reference and evaluates to NULL or an integer outside the bounds of the container, then NULL is returned.
 
 ### 16. Item and Test Fragments
