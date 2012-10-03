@@ -4,11 +4,13 @@
 * Similarly `mapping` refers to `categorizedStatistic`, which is not mentioned anywhere else.
 * The `float` and `stringInteraction` classes both define different attributes called `base`, which causes a clash.
 
+## Corner Cases
+
+* Section 15.1 of the spec introduces 'dotted' notation to allow tests to refer to variables within items (and particular instances of an item). This notation is possibly ambiguous. For example, `Q01.SCORE` is intended to refer to the `SCORE` variable within item `Q01`, but there is nothing to stop the test itself containing a variable called `Q01.SCORE`. Similarly for `Q01.1.SCORE` (and the specification also doesn't say whether to start counting at 0 or 1 there). Implementations therefore have to make a decision as to what they should do in these cases.
+
 ## Suggested spec alterations
 
 * The content of section 10.2 is now arguably in the wrong place.
-
-
 ## Other comments
 
 * There is no way to control the formatting of `float` values when substituting in MathML. This is necessary if you need to display numbers or a certain number of figures or want to avoid `float`-related rounding errors. The `printedVariable` element provides a means for doing this elsewhere. It would be useful to have an expression that behaves exactly the same way as `printedVariable` but instead generates a `string` value. This could then be assigned to a variable and substituted inside MathML.
