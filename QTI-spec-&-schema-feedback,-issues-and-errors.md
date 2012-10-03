@@ -1,12 +1,12 @@
-## Errors
+## Minor Errors
 
 * The `value` class refers to an associated class called `ordinaryStatistic` that appears to have existed in QTI 2.0 but does not feature anywhere in QTI 2.1. This should probably be removed.
 * Similarly `mapping` refers to `categorizedStatistic`, which is not mentioned anywhere else.
-* The `float` and `stringInteraction` classes both define different attributes called `base`, which causes a clash.
 
 ## Corner Cases
 
 * Section 15.1 of the spec introduces 'dotted' notation to allow tests to refer to variables within items (and particular instances of an item). This notation is possibly ambiguous. For example, `Q01.SCORE` is intended to refer to the `SCORE` variable within item `Q01`, but there is nothing to stop the test itself containing a variable called `Q01.SCORE`. Similarly for `Q01.1.SCORE` (and the specification also doesn't say whether to start counting at 0 or 1 there). Implementations therefore have to make a decision as to what they should do in these cases.
+* The `float` and `stringInteraction` classes both define different attributes called `base`, which causes a clash.
 
 ## Suggested spec alterations
 
