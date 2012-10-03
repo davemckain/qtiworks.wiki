@@ -1,7 +1,7 @@
 ## QTI Implementation, Conformance and Feedback
 
 * [[QTIWorks conformance and implementation notes]]
-* [[QTI spec schema feedback, issues and errors]]
+* [[QTI spec & schema feedback, issues and errors]]
 
 ## QTIWorks front-end
 
