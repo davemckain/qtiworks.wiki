@@ -6,7 +6,7 @@
 ## Corner Cases
 
 * Section 15.1 of the spec introduces 'dotted' notation to allow tests to refer to variables within items (and particular instances of an item). This notation is possibly ambiguous. For example, `Q01.SCORE` is intended to refer to the `SCORE` variable within item `Q01`, but there is nothing to stop the test itself containing a variable called `Q01.SCORE`. Similarly for `Q01.1.SCORE` (and the specification also doesn't say whether to start counting at 0 or 1 there). Implementations therefore have to make a decision as to what they should do in these cases.
-* The result of `branchRule` is supposed to be the identifier of an item, section or part. In a more complex test with selection (and replacement), there could be multiple possible matches for a single identifiers (expect in the case of test parts). Perhaps the dotted notation could be used here? It would have to be generalised to cover `assessmentSection`s and not just `assessmentItemRef`s though.
+* The result of `branchRule` is supposed to be the identifier of an item, section or part. In a more complex test with selection (and replacement), there could be multiple possible matches for a given identifier (except in the case of test parts). Perhaps a variant of the dotted notation could be used here?
 * The `float` and `stringInteraction` classes both define different attributes called `base`, which causes a clash.
 
 ## Suggested spec alterations
