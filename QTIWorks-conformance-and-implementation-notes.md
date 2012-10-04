@@ -103,9 +103,9 @@ Template processing is supported in full, subject to the following notes:
 
 ### 11. Tests
 
-Development of tests is due to start in Q4 2012.
+(Implementation of tests started in October 2012.)
 
-The Java information model in `qtiworks-jqtiplus` supports most of the classes in the information model, with the excepption of `assessmentSectionRef`.
+The Java information model in `qtiworks-jqtiplus` supports most of the classes in the information model, with the exception of `assessmentSectionRef`. There is no support for the (vaguely-defined) extension attributes on the `ordering` and `selection` classes.
 
 ### 12. Outcome Processing
 
