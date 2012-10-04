@@ -131,13 +131,13 @@ All expressions (with the exception of those used in tests only) have been fully
 Further notes on specific expressions:
 
 * `anyN`: If either `min` or `max` is a variable reference that evaluates to NULL, then any NULLs are replaced with the integer 0 and a runtime warning will be recorded.
-* `randomInteger`: If `min` is a variable reference that evaluates to NULL then it will be replaced with 0 and a runtime warning will be recorded. Likewise, if `max` evaluates to NULL then it is replaced with the resulting value of `min` plus 1; if `step` evaluates to NULL then it is replaced with 1.
-* `randomFloat`: If `min` is a variable reference that evaluates to NULL then it will be replaced with 0 and a runtime warning will be recorded. Likewise, if `max` evaluates to NULL then it is replaced with the resulting value of `min` plus 1. If the resulting value of `min` is greater than `max` then NULL is returned.
-* `index`: If `n` is a variable reference and evaluates to NULL or an integer outside the bounds of the container, then NULL is returned.
-* `repeat`: If `numberRepeats` is a variable reference that evaluates to NULL or an integer less than 1, then NULL is returned.
-* `equal`: If no tolerance value is given, then both are treated as 0.0. (The spec is not very precise here.) If either tolerance value is a variable reference that evaluates to NULL or a non-positive number, then NULL is returned. 
-* `equalRounded` & `roundTo`: If `figures` is a variable reference that evaluates to NULL or an integer outside the constraints of the `roundingMode`, then NULL is returned.
-* `patternMatch`: If `pattern` is a variable reference that evaluates to NULL then NULL is returned.
+* `randomInteger`: If `min` is a variable reference that evaluates to NULL then it will be replaced with 0 and a runtime warning will be recorded. Likewise, if `max` evaluates to NULL then it is replaced with the resulting value of `min` plus 1; if `step` evaluates to NULL then it is replaced with 1. Runtime warnings will be recorded in all of these cases.
+* `randomFloat`: If `min` is a variable reference that evaluates to NULL then it will be replaced with 0 and a runtime warning will be recorded. Likewise, if `max` evaluates to NULL then it is replaced with the resulting value of `min` plus 1. If the resulting value of `min` is greater than `max` then NULL is returned. Runtime warnings will be recorded in all of these cases.
+* `index`: If `n` is a variable reference and evaluates to NULL or an integer outside the bounds of the container, then NULL is returned and a runtime warning will be recorded.
+* `repeat`: If `numberRepeats` is a variable reference that evaluates to NULL or an integer less than 1, then NULL is returned and a runtime warning will be recorded.
+* `equal`: If no tolerance value is given, then both are treated as 0.0. (The spec is not very precise here.) If either tolerance value is a variable reference that evaluates to NULL or a non-positive number, then NULL is returned and a runtime warning will be recorded.
+* `equalRounded` & `roundTo`: If `figures` is a variable reference that evaluates to NULL or an integer outside the constraints of the `roundingMode`, then NULL is returned and a runtime warning will be recorded.
+* `patternMatch`: If `pattern` is a variable reference that evaluates to NULL then NULL is returned and a runtime warning will be recorded.
 
 ### 16. Item and Test Fragments
 
