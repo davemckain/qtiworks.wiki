@@ -2,6 +2,7 @@
 
 * The `value` class refers to an associated class called `ordinaryStatistic` that appears to have existed in QTI 2.0 but does not feature anywhere in QTI 2.1. This should probably be removed.
 * Similarly `mapping` refers to `categorizedStatistic`, which is not mentioned anywhere else.
+* Description of `preCondition` says "A preCondition is a simple expression attached to an assessmentSection or assessmentItemRef", but it may also be attached to a `testPart`.
 
 ## Corner Cases
 
