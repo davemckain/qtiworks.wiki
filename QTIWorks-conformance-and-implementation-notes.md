@@ -9,7 +9,7 @@ The discussion in this section follows the chapters of the QTI 2.1 "Assessment T
 
 The `assessmentItem` class is fairly well implemented in QTIWorks right up to the level of rendering and delivery.
 
-The `itemSessionControl` class is partly implemented in the base `qtiworks-jqtiplus` module, but needs refactored. This is only really used for delivering items within tests.
+The `itemSessionControl` class is implemented and there is logic to compute the effective value of this for each particular `assessmentItemRef`. Full implementation through to the level of rendering will occur during the implementation of tests. (See below.)
 
 QTIWorks supports the delivery of single `assessmentItem`s, using the notion of an _item delivery_ to configure aspects of the process, which features some concepts from the `itemSessionControl` class (normally only used in test delivery) as well as a number of other options.
 
@@ -105,19 +105,19 @@ Template processing is supported in full, subject to the following notes:
 
 (Implementation of tests started in October 2012.)
 
-The Java information model in `qtiworks-jqtiplus` supports most of the classes in the information model, with the exception of `assessmentSectionRef`. There is no support for the (vaguely-defined) extension attributes on the `ordering` and `selection` classes.
+The Java information model in `qtiworks-jqtiplus` supports most of the classes in the information model, with the exception of `assessmentSectionRef` (and there are no current plans to support this). There is no support for the (vaguely-defined) extension attributes on the `ordering` and `selection` classes.
 
 ### 12. Outcome Processing
 
-This will be refactored completed during test development.
+The model and logic for this is fully implemented.
 
 ### 13. Test-level Feedback
 
-As above.
+The basic model for this is implemented, but full implementation is part of test development.
 
 ### 14. Pre-conditions and Branching
 
-As above.
+This will be done in a later test development iteration.
 
 ### 15. Expressions
 
