@@ -99,7 +99,7 @@ This is supported and rendered acceptably.
 
 Template processing is supported in full, subject to the following notes:
 
-* `templateConstraint` currently runs up to 100 times before failing. There is no way to specify the number of times to run within the question, which some people felt would be useful.
+* By default, `templateConstraint` currently runs up to 100 times before failing. It is possible to change (but not remove) this limit via the JQTI+ API, or by the "delivery settings" concept within the QTIWorks engine itself. However, it is currently not possible to change this limit within the `assessmentItem` itself, which some people thought might be useful.
 
 ### 11. Tests
 
