@@ -115,16 +115,16 @@ In terms of the full-scale delivery of tests goes, this work is still under deve
 
 We soon expect to support:
 
-* Multiple `testPart`s.
+* Multiple `testPart`
 * `preCondition` (which will of course only work in linear/individual mode).
 * `testFeedback` with `during` access.
 * A restricted subset of `branchRule`. (There are unresolved corner cases when mixing this with selection and ordering. We will also of course only support linear/individual mode).
 
 We currently have no plans to implement:
 
-* `timeLimits`.
-* candidate comments.
-* `assessmentSectionRef`.
+* `timeLimits`
+* candidate comments
+* `assessmentSectionRef`
 
 ### 12. Outcome Processing
 
