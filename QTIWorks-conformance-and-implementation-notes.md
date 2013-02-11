@@ -11,7 +11,7 @@ The `assessmentItem` class is fairly well implemented in QTIWorks right up to th
 
 The `itemSessionControl` class is implemented and there is logic to compute the effective value of this for each particular `assessmentItemRef`. Full implementation through to the level of rendering will occur during the implementation of tests. (See below.)
 
-QTIWorks supports the delivery of single `assessmentItem`s, using the notion of an _item delivery_ to configure aspects of the process, which features some concepts from the `itemSessionControl` class (normally only used in test delivery) as well as a number of other options.
+QTIWorks supports the delivery of single `assessmentItem`s, using the notion of an _item delivery_ to configure aspects of the process, which features most concepts from the `itemSessionControl` class (normally only used in test delivery) as well as a number of other options.
 
 ### 5. Item Variables
 
@@ -103,9 +103,28 @@ Template processing is supported in full, subject to the following notes:
 
 ### 11. Tests
 
-(Implementation of tests started in October 2012.)
+The basic Java information model in `qtiworks-jqtiplus` supports most of the classes in the information model, with the exception of `assessmentSectionRef` (and there are no current plans to support this). There is no support for the (vaguely-defined) extension attributes on the `ordering` and `selection` classes.
 
-The Java information model in `qtiworks-jqtiplus` supports most of the classes in the information model, with the exception of `assessmentSectionRef` (and there are no current plans to support this). There is no support for the (vaguely-defined) extension attributes on the `ordering` and `selection` classes.
+In terms of the full-scale delivery of tests goes, this work is still under development and feedback. As of January 2013, we support the following:
+
+* Support for `assessmentSection`s, `selection` and `ordering`
+* All 4 combinations of `submissionMode` and `navigationMode`
+* All options in `itemSessionControl` (except for `allowComment`)
+* Rendering of the first `testPart` only.
+* `testFeedback` with `atEnd` access only.
+
+We soon expect to support:
+
+* Multiple `testPart`s.
+* `preCondition` (which will of course only work in linear/individual mode).
+* `testFeedback` with `during` access.
+* A restricted subset of `branchRule`. (There are unresolved corner cases when mixing this with selection and ordering. We will also of course only support linear/individual mode).
+
+We currently have no plans to implement:
+
+* `timeLimits`.
+* candidate comments.
+* `assessmentSectionRef`.
 
 ### 12. Outcome Processing
 
@@ -113,11 +132,11 @@ The model and logic for this is fully implemented.
 
 ### 13. Test-level Feedback
 
-The basic model for this is implemented, but full implementation is part of test development.
+See section 11 above.
 
 ### 14. Pre-conditions and Branching
 
-This will be done in a later test development iteration.
+See section 11 above.
 
 ### 15. Expressions
 
