@@ -9,7 +9,7 @@ The discussion in this section follows the chapters of the QTI 2.1 "Assessment T
 
 The `assessmentItem` class is fairly well implemented in QTIWorks right up to the level of rendering and delivery.
 
-The `itemSessionControl` class is implemented and there is logic to compute the effective value of this for each particular `assessmentItemRef`. Full implementation through to the level of rendering will occur during the implementation of tests. (See below.)
+The `itemSessionControl` class is implemented and there is logic to compute the effective value of this for each particular `assessmentItemRef`. Details about which parts of this are supported in test delivery can be found in Section 11 below.
 
 QTIWorks supports the delivery of single `assessmentItem`s, using the notion of an _item delivery_ to configure aspects of the process, which features most concepts from the `itemSessionControl` class (normally only used in test delivery) as well as a number of other options.
 
