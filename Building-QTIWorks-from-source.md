@@ -6,6 +6,12 @@ You will need:
 * [Apache Maven](http://maven.apache.org), version 3 or higher.
 * [Git](http://git-scm.com/), no particular version requirements.
 
+If you are interested in the MathAssess extensions then you will also want to install:
+
+* [Maxima](http://maxima.sourceforge.net/), version 5.20.0 or higher.
+
+The full QTIWorks project (including the MathAssess extensions) will still build, but the unit tests that require Maxima won't be run if it is not available and you will see some warning errors.
+
 The instructions below assume you are on a Unixy system such as Linux or Mac OS X, using a terminal window and a reasonable shell. Things should work fine on Windows too but you may need to issue commands slightly differently.
 
 # Getting the source code
@@ -31,3 +37,25 @@ We recommend using the **production** branch unless you have specific needs. You
 ```sh
 $ git checkout production
 ```
+
+# Build the project
+
+To build QTIWorks, simply issue:
+
+```sh
+$ mvn install
+```
+
+Maven should work its way through the various modules within the QTIWorks project, building each in turn. This may take several minutes, so please be patient.
+
+*Note*: Maven will download lots of dependencies and plugins the first time you build the project. (You therefore need an internet connection at this time!)
+
+If everything goes successfully, Maven should eventually finish cleanly and report **BUILD SUCCESS**.
+
+# Key build outputs
+
+Maven will build a number of WAR and JAR files and "install" the outputs of the build process in the local repository it maintains in your home directory. The ones you're most likely interested in are:
+
+* **QTIWorks Web Application**: You will find this under ``qtiworks-engine/target/
+* **JQTI+**: 
+
