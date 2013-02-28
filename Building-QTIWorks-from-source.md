@@ -14,7 +14,7 @@ The full QTIWorks project (including the MathAssess extensions) will still build
 
 The instructions below assume you are on a Unixy system such as Linux or Mac OS X, using a terminal window and a reasonable shell. Things should work fine on Windows too but you may need to issue commands slightly differently.
 
-# Getting the source code
+# 1. Get the source code
 
 QTIWorks uses git for version control. The [QTIWorks GitHub project page](http://github.com/davemckain/qtiworks) shows several ways of obtaining the code; the most useful is probably:
 
@@ -23,7 +23,7 @@ $ git clone git@github.com:davemckain/qtiworks.git
 $ cd qtiworks
 ```
 
-# Choose your preferred branch
+# 2. Choose your preferred branch
 
 The initial git clone will automatically check out the *master* branch. The key branches available are:
 
@@ -38,7 +38,7 @@ We recommend using the **production** branch unless you have specific needs. You
 $ git checkout production
 ```
 
-# Build the project
+# 3. Build the project
 
 To build QTIWorks, simply issue:
 
@@ -52,7 +52,7 @@ Maven should work its way through the various modules within the QTIWorks projec
 
 If everything goes successfully, Maven should eventually finish cleanly and report **BUILD SUCCESS**.
 
-# Key build outputs
+# 4. Key build outputs
 
 Maven will build a number of WAR and JAR files and "install" the outputs of the build process in the local repository it maintains in your home directory. The ones you're most likely interested in are:
 
