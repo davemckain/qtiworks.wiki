@@ -56,6 +56,6 @@ If everything goes successfully, Maven should eventually finish cleanly and repo
 
 Maven will build a number of WAR and JAR files and "install" the outputs of the build process in the local repository it maintains in your home directory. The ones you're most likely interested in are:
 
-* **QTIWorks Web Application**: You will find this under ``qtiworks-engine/target/
-* **JQTI+**: 
+* **QTIWorks Web Application**: You will find this under ``qtiworks-engine/target/qtiworks-engine-VERSION.war``. 
+* **JQTI+**: If you want to develop using the JQTI+ JAR, you probably want to be using Maven. But if not, you can obtain the built JAR under ``qtiworks-jqtiplus/target/qtiworks-jqtiplus-VERSION.jar``.
 
