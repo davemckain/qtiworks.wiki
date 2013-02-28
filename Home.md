@@ -2,7 +2,7 @@
 
 Coming soon...
 
-# QTI Conformance and Implementation notes
+# QTI conformance and implementation notes
 
 * [[QTIWorks conformance and implementation notes]]
 * [[QTI spec & schema feedback, issues and errors]]
