@@ -18,7 +18,7 @@ The instructions below assume you are on a Unixy system such as Linux or Mac OS 
 
 QTIWorks uses git for version control. The [QTIWorks GitHub project page](http://github.com/davemckain/qtiworks) shows several ways of obtaining the code; the most useful is probably:
 
-```sh
+```
 $ git clone git@github.com:davemckain/qtiworks.git
 $ cd qtiworks
 ```
@@ -34,7 +34,7 @@ There are other (sometimes temporary) development branches used for adding new f
 
 We recommend using the **production** branch unless you have specific needs. You can checkout this branch via:
 
-```sh
+```
 $ git checkout production
 ```
 
@@ -42,7 +42,7 @@ $ git checkout production
 
 To build QTIWorks, simply issue:
 
-```sh
+```
 $ mvn install
 ```
 
