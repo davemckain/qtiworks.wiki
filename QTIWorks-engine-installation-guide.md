@@ -29,6 +29,8 @@ local   all         postgres                          ident
 host    qtiworks    qtiworks    127.0.0.1/32          md5
 local   qtiworks    qtiworks                          trust
 ```
+The first 2 entries let you and the ``postgres`` user access all local database without requiring a password by just typing ``psql <databaseName>`` in your shell.
+
 Now reload PostgreSQL:
 ```
 root# service postgresql reload
