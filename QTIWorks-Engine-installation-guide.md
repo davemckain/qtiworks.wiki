@@ -120,6 +120,94 @@ Common errors here include:
 
 If you need to deploy a newer version of the webapp, an unsophisticated way of doing this is to stop Tomcat, delete the contents of the ``webapp`` directory (see A2), then unpack the updated WAR file again. Then start Tomcat.
 
+### Appendix B: Customised logging
+
+QTIWorks uses [slf4j](http://www.slf4j.org/) and [logback](http://logback.qos.ch/) to record log messages. The QTIWorks Engine webapp includes a bundled logback configuration that works fairly well. If you want more control over your logging, you can create your own ``logback.xml`` file and link to it using the ``logbackConfigFilePath`` context property. (It is a simple file path here, rather than a URI.)
+
+If you followed the recipe outlined in Appendix A, then your ``qtiworks.xml`` would look something like:
+
+```xml
+<Context path="/qtiworks" docBase="/path/to/webapp/directory/created/above">
+  <Parameter name="qtiWorksDeploymentPropertiesUri" value="file:/path/to/qtiworks-deployment.properties"/>
+  <Parameter name="logbackConfigFilePath" value="/path/to/your/logback.xml"/>
+</Context>
+```
+Here is an example logging configuration. This logs certain key things to separate files, which can be useful.
+```
+<configuration debug="false">
+
+  <!-- Create basic appender sending messages to STDOUT -->
+  <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+    <encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder">
+      <pattern>%-5level %date %thread [%logger{0}/%line#%method\(\)] - %msg%n</pattern>
+    </encoder>
+  </appender>
+
+  <!-- Main file logger -->
+  <appender name="QTIWORKS"  class="ch.qos.logback.core.FileAppender">
+    <file>/var/log/tomcat6/qtiworks.log</file>
+    <encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder">
+      <pattern>%-5level %date %thread [%logger{0}/%line#%method\(\)] - %msg%n</pattern>
+    </encoder>
+  </appender>
+
+  <!-- Appender for logging audit messages for logged in users -->
+  <appender name="AUDITOR" class="ch.qos.logback.core.FileAppender">
+    <file>/var/log/tomcat6/qtiworks-audit.log</file>
+    <encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder">
+      <pattern>[%date] %msg%n</pattern>
+    </encoder>
+  </appender>
+
+  <!-- Appender for logging audit messages for candidates -->
+  <appender name="CANDIDATE_AUDITOR" class="ch.qos.logback.core.FileAppender">
+    <file>/var/log/tomcat6/qtiworks-candidate-audit.log</file>
+    <encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder">
+      <pattern>[%date] %msg%n</pattern>
+    </encoder>
+  </appender>
+
+  <!-- Appender for logging intercepted Exceptions -->
+  <appender name="EXCEPTION_LOGGER" class="ch.qos.logback.core.FileAppender">
+    <file>/var/log/tomcat6/qtiworks-exceptions.log</file>
+    <encoder class="ch.qos.logback.classic.encoder.PatternLayoutEncoder">
+      <pattern>[%date] %msg%n%xEx{full}----------------%n</pattern>
+    </encoder>
+  </appender>
+
+  <!-- Auditing log -->
+  <logger name="AuditLogger" additivity="false" level="info">
+    <appender-ref ref="AUDITOR"/>
+  </logger>
+
+  <!-- Candidate Auditing log -->
+  <logger name="CandidateAuditLogger" additivity="false" level="info">
+    <appender-ref ref="CANDIDATE_AUDITOR"/>
+  </logger>
+
+  <!-- Exception logging -->
+  <logger name="uk.ac.ed.ph.qtiworks.web.LoggingHandlerExceptionResolver" additivity="false" level="info">
+    <appender-ref ref="EXCEPTION_LOGGER"/>
+  </logger>
+
+  <!-- Also log certain other services at info level -->
+  <logger name="uk.ac.ed.ph.qtiworks.config" level="info"/>
+  <logger name="uk.ac.ed.ph.qtiworks.services.ScheduledServices" level="info"/>
+
+  <!-- Uncomment when required -->
+  <!--
+  <logger name="uk.ac.ed.ph.jqtiplus" level="debug"/>
+  <logger name="uk.ac.ed.ph.qtiworks" level="debug"/>
+
+  <!-- Root logger -->
+  <root level="warn">
+    <appender-ref ref="STDOUT"/>
+    <appender-ref ref="QTIWORKS"/>
+  </root>
+</configuration>
+```                      
+
+
 
 **UNDER CONSTRUCTION**
 
