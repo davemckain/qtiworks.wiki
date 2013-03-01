@@ -205,15 +205,13 @@ Here is an example logging configuration. This logs certain key things to separa
     <appender-ref ref="QTIWORKS"/>
   </root>
 </configuration>
-```                      
+```
 
+## Appendix C: Basic PostgreSQL setup
 
+This shows you how to create a database for QTIWorks using PostgreSQL. It assumes you already have access to a local PostgreSQL installation.
 
-**UNDER CONSTRUCTION**
-
-Below is stuff pasted for later assembly into something coherent...
-
-### Database setup (PostgreSQL)
+FINISH BELOW
 
 Now create a user and database for the QTIWorks Engine. We'll use the name ``qtiworks`` for both. Assuming you have set PostgreSQL up to allow you to connect without a password, you can do this from the shell with the following commands:
 ```
@@ -236,31 +234,3 @@ Next check that the new user can really connect to the new database by running:
 $ psql -U qtiworks -h 127.0.0.1 qtiworks
 ```
 You should be prompted for you password, and will then find yourself with the PostgreSQL client command prompt afterwards. Press CTRL+D to exit.
-
-## Appendix: Basic local PostgreSQL installation on RHEL6
-
-```
-root# yum install postgresql-server postgresql
-root# service postgresql initdb
-root# service postgresql start 
-```
-I suggest now creating a PostgreSQL super-user role that corresponds to the Unix account name that you normally use:
-```
-root# su - postgres
-postgres# createuser -s <yourLoginName>
-```
-You should now edit the PostgreSQL access control file ``/var/lib/pgsql/data/pg_hba.conf`` as follows. Replace the last few lines with the following:
-```
-# TYPE  DATABASE    USER        CIDR-ADDRESS          METHOD
-local   all         <login>                           ident
-local   all         postgres                          ident
-
-host    qtiworks    qtiworks    127.0.0.1/32          md5
-local   qtiworks    qtiworks                          trust
-```
-Replace ``<login>`` with your Unix account name. These entries let you (and the ``postgres`` user) access all local database without requiring a password by just typing ``psql <databaseName>`` in your shell.
-
-Finally reload PostgreSQL:
-```
-root# service postgresql reload
-```
