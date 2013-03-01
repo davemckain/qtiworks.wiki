@@ -53,11 +53,19 @@ You will need to create a new database (in PostgreSQL or MySQL terminology) with
 
 The QTIWorks Engine (and QTIWorks Engine Manager) finds out how you've set things up via a configuration file called ``qtiworks-deployment.properties`` that you'll need to fill in. You will find a template for this under ``qtiworks-engine/default.qtiworks-deployment.properties`` that you should copy and update as appropriate. There are some instructions within the template to help you.
 
-## 8. (Recommended) Create an admin directory for managing QTIWorks Engine
+## 8. Create an admin directory for managing QTIWorks Engine
 
-I suggest you create a directory somewhere convenient and put the ``qtiworks-engine-manager.jar`` and your ``qtiworks-deployment.properties`` in there.
+I suggest you create a directory somewhere convenient and put the ``qtiworks-engine-manager.jar`` and your ``qtiworks-deployment.properties`` in there. That will make managing the engine easier.
 
-## 
+*Note*: I suggest removing the version number from the JAR name as it'll make the instructions below easy to copy and paste.
+
+## 9. Bootstrap the database
+
+In the admin directory you created above, type:
+```
+$ java -jar qtiworks-engine-manager.jar boostrap
+```
+
 
 
 **UNDER CONSTRUCTION**
