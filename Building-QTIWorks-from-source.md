@@ -10,7 +10,7 @@ If you are interested in the MathAssess extensions then you will also want to in
 
 * [Maxima](http://maxima.sourceforge.net/), version 5.20.0 or higher.
 
-The full QTIWorks project (including the MathAssess extensions) will still build if you haven't installed Maxima, but the unit tests that require Maxima won't be run and will issue warning messages.
+The full QTIWorks project (including the MathAssess extensions) will still build even if you haven't installed Maxima, but the unit tests that require Maxima won't be run and will issue warning messages.
 
 The instructions below assume you are on a Unixy system such as Linux or Mac OS X, using a terminal window and a reasonable shell. Things should work fine on Windows too but you may need to issue commands slightly differently.
 
