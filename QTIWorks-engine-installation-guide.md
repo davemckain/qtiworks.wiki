@@ -4,7 +4,7 @@ To run and administer the QTIWorks Engine web application, you will need:
 
 * [The Java Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html), version 6 or higher.
 * A Java web (servlet) container that supports the Servlet 2.5 Specification, such as [Tomcat](http://tomcat.apache.org/) version 6 or higher, or [Jetty](http://jetty.codehaus.org/jetty/) version 6 or higher.
-* A 
+* Access to a relational database. We have tested [PostgreSQL](http://www.postgresql.org/) and [MySQL](http://www.mysql.com/), but other popular databases should work fine, especially those listed under (SQL Dialects)[http://docs.jboss.org/hibernate/orm/4.1/manual/en-US/html/ch03.html#configuration-optional-dialects] in the documentation for the Hibernate database abstraction library.
 
 If you want to support the MathAssess QTI extensions then you will also need to install:
 
