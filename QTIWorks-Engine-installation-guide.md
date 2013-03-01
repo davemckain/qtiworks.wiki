@@ -59,12 +59,15 @@ I suggest you create a directory somewhere convenient and put the ``qtiworks-eng
 
 *Note*: I suggest removing the version number from the JAR name as it'll make the instructions below easy to copy and paste.
 
-## 9. Bootstrap the database
+## 9. Bootstrap the database schema
 
 In the admin directory you created above, type:
 ```
-$ java -jar qtiworks-engine-manager.jar boostrap
+$ java -jar qtiworks-engine-manager.jar bootstrap
 ```
+If successful, this should output a few lines of logging output and complete successfully. Any problems will yield scary log messages and stack traces, which might help you diagnose what is amiss. The most likely problem will be your database connection parameters, so check what you have entered in ``qtiworks-deployment.properties`` against those which are required to connect to your database.
+
+##
 
 
 
