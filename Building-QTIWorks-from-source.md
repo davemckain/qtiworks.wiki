@@ -25,7 +25,7 @@ $ cd qtiworks
 
 ## 3. Choose your preferred branch
 
-The initial git clone will automatically check out the *master* branch. The key branches available are:
+The initial git clone will automatically check out the **master** branch. The key branches available are:
 
 * **master**: this is the bleeding edge branch, which will receive working bits of new functionality first. Development releases of QTIWorks are made from this branch for feedback and testing. This branch should always build and run successfully, though there may be unexpected regressions and breakages so it's probably best used for evaluating and enhancing QTIWorks.
 * **production**: this is the most stable branch, which is used to create production releases of QTIWorks. This should always build and run successfully and be expected to be stable. This is your safest best if you want to use QTIWorks for "real" assessment.
