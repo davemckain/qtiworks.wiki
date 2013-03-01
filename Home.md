@@ -9,7 +9,7 @@ Coming soon...
 
 # QTIWorks Engine installation & administration
 
-Installation guide coming soon...
+* [[QTIWorks Engine installation guide]]
 
 # QTIWorks for developers
 
