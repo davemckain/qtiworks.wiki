@@ -85,12 +85,40 @@ Tomcat supports a number of ways for deploying webapps. We suggest the following
 
 #### A1. Create a directory to house the running webapp
 
-Create a directory that is readable to the user that the Tomcat server runs as. (It doesn't have to be writable). In here, copy your ``qtiworks-deployment.properties`` file. You might want to copy ``qtiworks-engine-manager.jar`` here too, so this directory could actually be the same as the one you created in 
+Create a directory that is readable to the user that the Tomcat server runs as. (It doesn't have to be writable). In here, copy your ``qtiworks-deployment.properties`` file. You might want to copy ``qtiworks-engine-manager.jar`` here too, so this directory could actually be the same as the one you created in step 8 above.
 
-#### A1. Unpack the QTIWorks Engine WAR
+#### A2. Unpack the QTIWorks Engine WAR
 
+Create a subdirectory in the one you created above, called ``webapp`` or similar. Then change into this directory and unpack the ``qtiworks-engine.war`` file using:
+```
+$ jar xvf /path/to/qtiworks-engine.war
+```
+#### A3. Create a Tomcat context XML configuration for the QTIWorks Engine
 
+In this directory, create a file called ``qtiworks.xml`` as follows:
 
+```xml
+<Context path="/qtiworks" docBase="/path/to/webapp/directory/created/above">
+  <Parameter name="qtiWorksDeploymentPropertiesUri" value="file:/path/to/qtiworks-deployment.properties"/>
+</Context>
+```
+You can change the ``path`` attribute in the XML to deploy the webapp under a different location. (Alternatively, you can omit this completely, and give the XML file a different name, which has the same effect.)
+
+#### A4. Deploy and run the webapp
+
+Copy the XML file you created in A3 to ``conf/Catalina/localhost``. (This location may be ``/etc/tomcat6/Catalina/localhost`` or similar if you have installed Tomcat as some kind of Linux package.)
+
+If Tomcat is not already running, start it now. It should read the QTIWorks Engine XML configuration during startup and deploy the webapp. Watch out for errors, which may appear in the Tomcat logs directory. If Tomcat is running already, it may or may not deploy the new webapp automatically. You may want to restart Tomcat to make sure.
+
+Common errors here include:
+
+* The webapp files, the context XML or ``qtiworks-deployment.properties`` are not readable by the Tomcat user. You may have to tweak permissions to fix this.
+* The paths specified in your context XML are wrong. Check the logs.
+* You forgot to put the database driver JDBC in your Tomcat logs directory.
+
+#### A5. Updating the webapp
+
+If you need to deploy a newer version of the webapp, an unsophisticated way of doing this is to stop Tomcat, delete the contents of the ``webapp`` directory (see A2), then unpack the updated WAR file again. Then start Tomcat.
 
 
 **UNDER CONSTRUCTION**
