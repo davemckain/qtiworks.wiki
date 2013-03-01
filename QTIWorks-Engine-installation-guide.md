@@ -67,7 +67,19 @@ $ java -jar qtiworks-engine-manager.jar bootstrap
 ```
 If successful, this should output a few lines of logging output and complete successfully. Any problems will yield scary log messages and stack traces, which might help you diagnose what is amiss. The most likely problem will be your database connection parameters, so check what you have entered in ``qtiworks-deployment.properties`` against those which are required to connect to your database.
 
-##
+## 10. Configure and deploy the QTIWorks Engine webapp
+
+This step depends heavily on what servlet container you use and how you deploy your webapps. The key thing you'll need to do is set a "context parameter" telling QTIWorks where to load your ``qtiworks-deployment.properties`` file (or a copy of this file). This property MUST be called ``qtiWorksDeploymentPropertiesUri`` and should be a file URI of the form ``file:/path/to/qtiworks-deployment.properties``. You will need to make sure your servlet container can read this file.
+
+A suggested method for doing this with Tomcat is outlined below.
+
+## 11. Run and test the webapp
+
+Once deployed, you should be able to access and run QTIWorks. The bootstrap process above will have loaded in the sample items and you should be able to use the public demos. You may now want to create some user accounts, which can also be done using the ``qtiworks-engine-manager.jar``.
+
+## Appendices
+
+## Appendix A: Deploying to Tomcat 6 or 7
 
 
 
