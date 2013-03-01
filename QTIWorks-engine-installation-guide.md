@@ -2,6 +2,8 @@
 
 Below is stuff pasted for later assembly into something coherent...
 
+### Database setup (PostgreSQL)
+
 Now create a user and database for the QTIWorks Engine. We'll use the name ``qtiworks`` for both. Assuming you have set PostgreSQL up to allow you to connect without a password, you can do this from the shell with the following commands:
 ```
 $ createuser -DPRS qtiworks
