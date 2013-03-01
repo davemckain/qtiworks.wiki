@@ -11,7 +11,7 @@ $ createdb -O qtiworks qtiworks
 ```
 You will be asked to choose a password for the ``qtiworks`` user. Remember this as you'll need it later.
 
-You now need to edit the PostgreSQL access control file ``/var/lib/pgsql/data/pg_hba.conf`` to let this new user connect to the database. Add the following line:
+You now need to edit the PostgreSQL access control file (probably ``/var/lib/pgsql/data/pg_hba.conf``) to let this new user connect to the database. Add the following line:
 ```
 # TYPE  DATABASE    USER        CIDR-ADDRESS          METHOD
 host    qtiworks    qtiworks    127.0.0.1/32           md5
