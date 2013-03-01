@@ -17,7 +17,7 @@ host    qtiworks    qtiworks    127.0.0.1/32           md5
 Then tell PostgreSQL to reload itself using:
 ```
 root# service postgresql reload
-````
+```
 
 ## Appendix: Basic local PostgreSQL installation on RHEL6
 
