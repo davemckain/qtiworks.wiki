@@ -6,7 +6,7 @@ To run and administer the QTIWorks Engine web application, you will need:
 * [The Java Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html), version 6 or higher.
 * A Java web (servlet) container that supports the Servlet 2.5 Specification, such as [Tomcat](http://tomcat.apache.org/) version 6 or higher, or [Jetty](http://jetty.codehaus.org/jetty/) version 6 or higher. This document will assume you know the basics about running your servlet container. You may need to ask your local IT services for support with this, but note that it's easy to download and run Tomcat without requiring it to be properly installed.
 * Access to a relational database. The QTIWorks Engine stores some data in a database. We have tested [PostgreSQL](http://www.postgresql.org/) and [MySQL](http://www.mysql.com/), but other popular databases should work fine, especially those listed under (SQL Dialects)[http://docs.jboss.org/hibernate/orm/4.1/manual/en-US/html/ch03.html#configuration-optional-dialects] in the documentation for the Hibernate database abstraction library. This document will assume you know the basics about running and accessing your database. You may need to ask your local IT services for support with this.
-* Some free disk space. As well as using a relational database, the QTIWorks Engine stores uploaded content packages and assessment XML in the filesystem, as well as some internal XML files used to model candidates' progress within assessments. The amount of free space required will depend on the actual usage of QTIWorks; this is unlikely to be an issue at first. We strongly recommend that you use local disk space for this, rather than networked filesystems.
+* Some free disk space. As well as using a relational database, the QTIWorks Engine stores uploaded content packages and assessment XML in the filesystem, as well as some internal XML files used to model candidates' progress within assessments. The amount of free space required will depend on the actual usage of QTIWorks; this is unlikely to be an issue at first.
 
 If you want to support the MathAssess QTI extensions then you will also need to install:
 
@@ -16,16 +16,39 @@ We recommend putting your servlet container "behind" a standard web server or we
 
 ## 2. Obtain the QTIWorks Engine binaries
 
-*Note*: We will make binaries available for download once we get near a final 1.0 release. In the mean time, please consult [[Building QTIWorks from source]] to build from source.
+*Note*: We will make binaries available for download once we get nearer a final 1.0 release. In the mean time, please consult [[Building QTIWorks from source]] to build from source.
 
 You will need the following binaries:
 
-* *qtiworks-engine-VERSION.war*: This is the QTIWorks Engine web application, which will be deployed to your servlet container.
-* *qtiworks-engine-manager-VERSION.jar*: This is a Java archive that lets you perform certain administrative tasks on the QTIWorks Engine from the command line. It is also used to perform the initial database bootstrap before you run the engine webapp for the first time.
+* **qtiworks-engine-VERSION.war**: This is the QTIWorks Engine web application, which will be deployed to your servlet container.
+* **qtiworks-engine-manager-VERSION.jar**: This is a Java archive that lets you perform certain administrative tasks on the QTIWorks Engine from the command line. It is also used to perform the initial database bootstrap before you run the engine webapp for the first time.
 
 If you are building from source, you will find these under ``qtiworks-engine/target/qtiworks-engine-VERSION.war`` and ``qtiworks-engine-manager/target/qtiworks-engine-manager-VERSION.jar`` respectively.
 
+## 3. Download the JDBC driver for your database
 
+You will need the JDBC driver (Java connector) for your database. Links for PostgreSQL and MySQL are below; consult your DB documentation if you are using something else.
+
+* [PostgreSQL](http://jdbc.postgresql.org/download.html) (NB: Download the JDBC 4 driver)
+* [MySQL](http://dev.mysql.com/downloads/connector/j/)
+
+## 4. Install your JDBC into your servlet container
+
+You need to copy the JDBC driver you downloaded above into the location your servlet container provides for installing shared/additional libraries. 
+
+*Hint*: In the case of Tomcat, this is often a directory called ``lib`` at the top of the Tomcat file hierarchy. If you have installed a Linux Tomcat package, you may have to look elsewhere. On Red Hat Enterprise Linux 6, the current location is ``/usr/share/tomcat6/lib``.
+
+## 5. Set up the file store
+
+Choose or create the directory where the QTIWorks Engine will store its files. You will need to ensure that this directory is fully readable, accessible and writable by the process that your servlet container runs under. You may need to use some kind of combination of permissions and/or access control lists (ACLs), and this may require you asking your local IT support.
+
+We strongly recommend that you use local disk space for this, rather than networked filesystems.
+
+## 6. Create the QTIWorks Engine database
+
+You will need to create a new database (in PostgreSQL or MySQL terminology) within your database server for QTIWorks Engine. You may need to ask your local IT support or database administrator to do this for you. Regardless of whether you or someone else creates your database, you will need to know the name of the database, the username/password you connect with (or equivalent), the host and/or port the database server is accessed at (if appropriate) and any other connection parameters that may be required.
+
+## 7. Create a ``qtiworks-deployment.properties`` configuration
 
 
 **UNDER CONSTRUCTION**
