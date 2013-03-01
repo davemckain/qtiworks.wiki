@@ -40,15 +40,15 @@ $ git checkout production
 
 ## 4. Build the project
 
-To build QTIWorks, simply issue:
+QTIWorks is built using the Maven build management tool. To build QTIWorks, simply issue:
 
 ```
 $ mvn install
 ```
 
-Maven should work its way through the various modules within the QTIWorks project, building each in turn. This may take several minutes, so please be patient.
+Maven should work its way through the various modules within the QTIWorks project, building each one in turn. This may take several minutes at first, so please be patient.
 
-*Note*: Maven will download lots of dependencies and plugins the first time you build the project. (You therefore need an internet connection at this time!)
+*Note*: Maven will download lots of dependencies and plugins the first time you build the project, so please be extra patient that time. (You therefore need an internet connection at this time; later on you'll be able to build while offline.)
 
 If everything goes successfully, Maven should eventually finish cleanly and report **BUILD SUCCESS**.
 
