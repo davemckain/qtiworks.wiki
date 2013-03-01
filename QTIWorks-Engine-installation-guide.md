@@ -79,7 +79,17 @@ Once deployed, you should be able to access and run QTIWorks. The bootstrap proc
 
 ## Appendices
 
-## Appendix A: Deploying to Tomcat 6 or 7
+### Appendix A: Deploying to Tomcat 6 or 7
+
+Tomcat supports a number of ways for deploying webapps. We suggest the following method:
+
+#### A1. Create a directory to house the running webapp
+
+Create a directory that is readable to the user that the Tomcat server runs as. (It doesn't have to be writable). In here, copy your ``qtiworks-deployment.properties`` file. You might want to copy ``qtiworks-engine-manager.jar`` here too, so this directory could actually be the same as the one you created in 
+
+#### A1. Unpack the QTIWorks Engine WAR
+
+
 
 
 
