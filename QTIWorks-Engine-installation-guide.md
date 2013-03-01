@@ -7,6 +7,7 @@ To run and administer the QTIWorks Engine web application, you will need:
 * A Java web (servlet) container that supports the Servlet 2.5 Specification, such as [Tomcat](http://tomcat.apache.org/) version 6 or higher, or [Jetty](http://jetty.codehaus.org/jetty/) version 6 or higher. This document will assume you know the basics about running your servlet container. You may need to ask your local IT services for support with this, but note that it's easy to download and run Tomcat without requiring it to be properly installed.
 * Access to a relational database. The QTIWorks Engine stores some data in a database. We have tested [PostgreSQL](http://www.postgresql.org/) and [MySQL](http://www.mysql.com/), but other popular databases should work fine, especially those listed under (SQL Dialects)[http://docs.jboss.org/hibernate/orm/4.1/manual/en-US/html/ch03.html#configuration-optional-dialects] in the documentation for the Hibernate database abstraction library. This document will assume you know the basics about running and accessing your database. You may need to ask your local IT services for support with this.
 * Some free disk space. As well as using a relational database, the QTIWorks Engine stores uploaded content packages and assessment XML in the filesystem, as well as some internal XML files used to model candidates' progress within assessments. The amount of free space required will depend on the actual usage of QTIWorks; this is unlikely to be an issue at first.
+* Access to an SMTP server so that the QTIWorks Engine can send emails.
 
 If you want to support the MathAssess QTI extensions then you will also need to install:
 
@@ -49,6 +50,14 @@ We strongly recommend that you use local disk space for this, rather than networ
 You will need to create a new database (in PostgreSQL or MySQL terminology) within your database server for QTIWorks Engine. You may need to ask your local IT support or database administrator to do this for you. Regardless of whether you or someone else creates your database, you will need to know the name of the database, the username/password you connect with (or equivalent), the host and/or port the database server is accessed at (if appropriate) and any other connection parameters that may be required.
 
 ## 7. Create a ``qtiworks-deployment.properties`` configuration
+
+The QTIWorks Engine (and QTIWorks Engine Manager) finds out how you've set things up via a configuration file called ``qtiworks-deployment.properties`` that you'll need to fill in. You will find a template for this under ``qtiworks-engine/default.qtiworks-deployment.properties`` that you should copy and update as appropriate. There are some instructions within the template to help you.
+
+## 8. (Recommended) Create an admin directory for managing QTIWorks Engine
+
+I suggest you create a directory somewhere convenient and put the ``qtiworks-engine-manager.jar`` and your ``qtiworks-deployment.properties`` in there.
+
+## 
 
 
 **UNDER CONSTRUCTION**
