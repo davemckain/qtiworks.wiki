@@ -2,11 +2,20 @@
 
 Below is stuff pasted for later assembly into something coherent...
 
-Now create a user and database for the QTIWorks Engine. We'll use the name ``qtiworks`` for both.
+Now create a user and database for the QTIWorks Engine. We'll use the name ``qtiworks`` for both. Assuming you have set PostgreSQL up to allow you to connect without a password, you can do this from the shell with the following commands:
 ```
 $ createuser -DPRS qtiworks
 $ createdb -O qtiworks qtiworks
 ```
+You now need to edit the PostgreSQL access control file ``/var/lib/pgsql/data/pg_hba.conf`` to let this new user connect to the database. Add the following line:
+```
+# TYPE  DATABASE    USER        CIDR-ADDRESS          METHOD
+host    qtiworks    qtiworks    127.0.0.1/32          md5
+```
+Then tell PostgreSQL to reload itself using:
+```
+root# service postgresql reload
+````
 
 ## Appendix: Basic local PostgreSQL installation on RHEL6
 
@@ -23,18 +32,15 @@ postgres# createuser -s <yourLoginName>
 You should now edit the PostgreSQL access control file ``/var/lib/pgsql/data/pg_hba.conf`` as follows. Replace the last few lines with the following:
 ```
 # TYPE  DATABASE    USER        CIDR-ADDRESS          METHOD
-local   all         yourLoginName                     ident
+local   all         <login>                           ident
 local   all         postgres                          ident
 
 host    qtiworks    qtiworks    127.0.0.1/32          md5
 local   qtiworks    qtiworks                          trust
 ```
-The first 2 entries let you and the ``postgres`` user access all local database without requiring a password by just typing ``psql <databaseName>`` in your shell.
+Replace ``<login>`` with your Unix account name. These entries let you (and the ``postgres`` user) access all local database without requiring a password by just typing ``psql <databaseName>`` in your shell.
 
-Now reload PostgreSQL:
+Finally reload PostgreSQL:
 ```
 root# service postgresql reload
 ```
-
-
-
