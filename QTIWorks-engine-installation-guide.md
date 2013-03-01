@@ -9,6 +9,8 @@ Now create a user and database for the QTIWorks Engine. We'll use the name ``qti
 $ createuser -DPRS qtiworks
 $ createdb -O qtiworks qtiworks
 ```
+You will be asked to choose a password for the ``qtiworks`` user. Remember this as you'll need it later.
+
 You now need to edit the PostgreSQL access control file ``/var/lib/pgsql/data/pg_hba.conf`` to let this new user connect to the database. Add the following line:
 ```
 # TYPE  DATABASE    USER        CIDR-ADDRESS          METHOD
@@ -18,6 +20,11 @@ Then tell PostgreSQL to reload itself using:
 ```
 root# service postgresql reload
 ```
+Next check that the new user can really connect to the new database by running:
+```
+$ psql -U qtiworks -h 127.0.0.1 qtiworks
+```
+You should be prompted for you password, and will then find yourself with the PostgreSQL client command prompt afterwards. Press CTRL+D to exit.
 
 ## Appendix: Basic local PostgreSQL installation on RHEL6
 
