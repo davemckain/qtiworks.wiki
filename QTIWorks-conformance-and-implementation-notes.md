@@ -104,7 +104,7 @@ Template processing is supported in full, subject to the following notes:
 
 The basic Java information model in `qtiworks-jqtiplus` supports most of the classes in the information model, with the exception of `assessmentSectionRef` (and there are no current plans to support this). There is no support for the (vaguely-defined) extension attributes on the `ordering` and `selection` classes.
 
-In terms of the full-scale delivery of tests goes, this work is still under development and feedback. As of 2nd March 2013, we support the following:
+In terms of the full-scale delivery of tests goes, this work is still under development and feedback. As of 2nd March 2013, we support the full delivery and rendering of the following features:
 
 * Support for `assessmentSection`s, `selection` and `ordering`
 * All 4 combinations of `submissionMode` and `navigationMode`
@@ -112,6 +112,8 @@ In terms of the full-scale delivery of tests goes, this work is still under deve
 * Multiple `testPart`s
 * `testFeedback`
 * `preConditions` on `testPart`s
+
+When delivering tests containing one `testPart`, the sole `testPart` is entered immediately when the test is started, and the overall test feedback is combined with the `testPart` feedback and shown immediately when the `testPart` is ended. For tests with multiple `testParts`, we provide an explicit test entry page, and show the overall test feedback separately once the final `testPart` has been exited.
 
 We soon expect to support:
 
