@@ -1,5 +1,4 @@
 This document summarises QTIWorks' support for (and conformance of) the QTI 2.1 specification. 
-It is currently written against Draft 13 (July 2012).
 
 ## Assessment Test, Section and Item Information Model
 
@@ -105,19 +104,18 @@ Template processing is supported in full, subject to the following notes:
 
 The basic Java information model in `qtiworks-jqtiplus` supports most of the classes in the information model, with the exception of `assessmentSectionRef` (and there are no current plans to support this). There is no support for the (vaguely-defined) extension attributes on the `ordering` and `selection` classes.
 
-In terms of the full-scale delivery of tests goes, this work is still under development and feedback. As of January 2013, we support the following:
+In terms of the full-scale delivery of tests goes, this work is still under development and feedback. As of 2nd March 2013, we support the following:
 
 * Support for `assessmentSection`s, `selection` and `ordering`
 * All 4 combinations of `submissionMode` and `navigationMode`
 * All options in `itemSessionControl` (except for `allowComment`)
-* Rendering of the first `testPart` only.
-* `testFeedback` with `atEnd` access only.
+* Multiple `testPart`s
+* `testFeedback`
+* `preConditions` on `testPart`s
 
 We soon expect to support:
 
-* Multiple `testPart`
-* `preCondition` (which will of course only work in linear/individual mode).
-* `testFeedback` with `during` access.
+* `preCondition`s elsewhere (which will of course only work in linear/individual mode).
 * A restricted subset of `branchRule`. (There are unresolved corner cases when mixing this with selection and ordering. We will also of course only support linear/individual mode).
 
 We currently have no plans to implement:
