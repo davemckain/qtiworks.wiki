@@ -106,7 +106,7 @@ The basic Java information model in `qtiworks-jqtiplus` supports most of the cla
 
 In terms of the full-scale delivery of tests goes, this work is still under development and feedback. As of 2nd March 2013, we support the full delivery and rendering of the following features:
 
-* Support for `assessmentSection`s, `selection` and `ordering`
+* Support for `assessmentSection`, `selection` and `ordering`
 * All 4 combinations of `submissionMode` and `navigationMode`
 * All options in `itemSessionControl` (except for `allowComment`)
 * Multiple `testPart`s
