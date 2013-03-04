@@ -12,6 +12,7 @@
 ## Suggested spec alterations
 
 * The content of section 10.2 is now arguably in the wrong place.
+* In the definition of `testFeedback` in section 13, it may be worth clarifying that `during` access is effectively useless in simultaneous submission mode. It may also be worth clarifying the sentence "directly following outcome processing (during the test) or at the end of the testPart ..." as both options actually amount to the same thing in simultaneous mode. QTIWorks has chosen to ignore `during` feedback when in simultaneous mode. 
 
 ## Other comments
 
