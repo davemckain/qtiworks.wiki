@@ -22,4 +22,4 @@
 * The `divide` operator explicitly says that NULL should be returned if the division yields the value infinity. Should the other arithmetic operators do the same in the cases of overflow?
 * There are a number of number-related conversion & overflow cases that should be clarified or at least mentioned, as many authors will be unaware of these concepts. For example, the range of integral `float`s is larger than the range of integers, and the expressions involving decimal places only work within the range of the `float` type.
 * A meta-comment to the above points is that it might have been useful to have an *exact* numeric type.
-* The collection of expressions for manipulating `string`s would benefit from being a bit richer. This would make templated language questions easier to produce.
+* The collection of expressions for manipulating `string`s would benefit from being a bit richer. This would make templated _language_ questions (e.g. conjugation of regular weak German verbs) easier to produce.
