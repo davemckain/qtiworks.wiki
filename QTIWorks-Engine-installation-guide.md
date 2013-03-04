@@ -216,30 +216,3 @@ Here is an example logging configuration. This logs certain key things to separa
   </root>
 </configuration>
 ```
-### Appendix C: Basic PostgreSQL setup
-
-This shows you how to create a database for QTIWorks using PostgreSQL. It assumes you already have access to a local PostgreSQL installation.
-
-FINISH BELOW
-
-Now create a user and database for the QTIWorks Engine. We'll use the name ``qtiworks`` for both. Assuming you have set PostgreSQL up to allow you to connect without a password, you can do this from the shell with the following commands:
-```
-$ createuser -DPRS qtiworks
-$ createdb -O qtiworks qtiworks
-```
-You will be asked to choose a password for the ``qtiworks`` user. Remember this as you'll need it later.
-
-You now need to edit the PostgreSQL access control file (probably ``/var/lib/pgsql/data/pg_hba.conf``) to let this new user connect to the database. Add the following line:
-```
-# TYPE  DATABASE    USER        CIDR-ADDRESS          METHOD
-host    qtiworks    qtiworks    127.0.0.1/32           md5
-```
-Then tell PostgreSQL to reload itself using:
-```
-root# service postgresql reload
-```
-Next check that the new user can really connect to the new database by running:
-```
-$ psql -U qtiworks -h 127.0.0.1 qtiworks
-```
-You should be prompted for you password, and will then find yourself with the PostgreSQL client command prompt afterwards. Press CTRL+D to exit.
