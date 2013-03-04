@@ -73,7 +73,9 @@ In the admin directory you created above, type:
 ```
 $ java -jar qtiworks-engine-manager.jar bootstrap
 ```
-If successful, this should output a few lines of logging output and complete successfully. Any problems will yield scary log messages and stack traces, which might help you diagnose what is amiss. The most likely problem will be your database connection parameters, so check what you have entered in ``qtiworks-deployment.properties`` against those which are required to connect to your database.
+If successful, this should output a lot of logging output and complete successfully. Unfortunately, the first time you'll run this you will see some log messages recorded at error level. I therefore recommend running the above once more; there should be no errors noted the second time.
+
+If you see errors recorded second time round, or stack traces, then you probably have a problem with your database connection parameters. Check what you have entered in ``qtiworks-deployment.properties`` against those which are required to connect to your database.
 
 ### 9. Configure and deploy the QTIWorks Engine webapp
 
