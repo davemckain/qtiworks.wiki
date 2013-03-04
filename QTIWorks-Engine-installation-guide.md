@@ -79,9 +79,9 @@ If you see errors recorded second time round, or stack traces, then you probably
 
 ### 9. Configure and deploy the QTIWorks Engine webapp
 
-This step depends heavily on what servlet container you use and how you deploy your webapps. The key thing you'll need to do is set a "context parameter" telling QTIWorks where to load your ``qtiworks-deployment.properties`` file (or a copy of this file). This property MUST be called ``qtiWorksDeploymentPropertiesUri`` and should be a file URI of the form ``file:/path/to/qtiworks-deployment.properties``. You will need to make sure your servlet container can read this file.
+This step depends heavily on what servlet container you use and how you deploy your webapps to it. The key thing you'll need to do is set a "servlet context parameter" telling QTIWorks where to load your ``qtiworks-deployment.properties`` file (or a copy of this file). This property _must_ be called ``qtiWorksDeploymentPropertiesUri`` and should be a file URI of the form ``file:/path/to/qtiworks-deployment.properties``. You will need to make sure your servlet container can read this file.
 
-A suggested method for doing this with Tomcat is outlined below.
+A suggested method for doing this with Tomcat is outlined in Appendix A below.
 
 ### 10. Run and test the webapp
 
@@ -116,7 +116,7 @@ You can change the ``path`` attribute in the XML to deploy the webapp under a di
 
 #### A4. Deploy and run the webapp
 
-Copy the XML file you created in A3 to ``conf/Catalina/localhost``. (This location may be ``/etc/tomcat6/Catalina/localhost`` or similar if you have installed Tomcat as some kind of Linux package.)
+Copy the XML file you created in A3 to ``conf/Catalina/localhost``, making sure the file will be readable by the Tomcat process. (This location may be ``/etc/tomcat6/Catalina/localhost`` or similar if you have installed Tomcat as some kind of Linux package.)
 
 If Tomcat is not already running, start it now. It should read the QTIWorks Engine XML configuration during startup and deploy the webapp. Watch out for errors, which may appear in the Tomcat logs directory. If Tomcat is running already, it may or may not deploy the new webapp automatically. You may want to restart Tomcat to make sure.
 
@@ -124,7 +124,9 @@ Common errors here include:
 
 * The webapp files, the context XML or ``qtiworks-deployment.properties`` are not readable by the Tomcat user. You may have to tweak permissions to fix this.
 * The paths specified in your context XML are wrong. Check the logs.
-* You forgot to put the database driver JDBC in your Tomcat logs directory.
+* You forgot to put the database driver JDBC in your Tomcat logs directory. This should be made clear in the logs.
+
+The key Tomcat log file will be ``logs/catalina.out`` for "local" Tomcat installations, or somewhere like ``/var/log/tomcat6/catalina.out`` if Tomcat has been installed as a Linux package.
 
 #### A5. Updating the webapp
 
