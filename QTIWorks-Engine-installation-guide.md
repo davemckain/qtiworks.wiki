@@ -204,11 +204,6 @@ Here is an example logging configuration. This logs certain key things to separa
   <logger name="uk.ac.ed.ph.qtiworks.config" level="info"/>
   <logger name="uk.ac.ed.ph.qtiworks.services.ScheduledServices" level="info"/>
 
-  <!-- Uncomment when required -->
-  <!--
-  <logger name="uk.ac.ed.ph.jqtiplus" level="debug"/>
-  <logger name="uk.ac.ed.ph.qtiworks" level="debug"/>
-
   <!-- Root logger -->
   <root level="warn">
     <appender-ref ref="STDOUT"/>
