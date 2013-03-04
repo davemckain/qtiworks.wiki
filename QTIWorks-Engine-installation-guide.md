@@ -1,4 +1,12 @@
-## 1. Requirements
+## Important note!
+
+QTIWorks is still under development and not yet production quality. While you can run and evaluate it now, I recommend *not* using it for real assessment as changes to the database schema and internal data storage structures over the next few work iterations will mean you'll need to run schema migration scripts and occasionally delete old assessment data if you want to keep existing data.
+
+I will remove this notice once we are suitably near a 1.0 release with a stable schema.
+
+## Installation instructions
+
+### 0. Requirements
 
 To run and administer the QTIWorks Engine web application, you will need:
 
