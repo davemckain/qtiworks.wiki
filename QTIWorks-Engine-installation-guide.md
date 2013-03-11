@@ -59,11 +59,11 @@ You will need to create a new database (in PostgreSQL or MySQL terminology) with
 
 ### 6. Create a ``qtiworks-deployment.properties`` configuration
 
-The QTIWorks Engine (and QTIWorks Engine Manager) finds out how you've set things up via a configuration file called ``qtiworks-deployment.properties`` that you'll need to fill in. You will find a template for this under ``qtiworks-engine/default.qtiworks-deployment.properties`` that you should copy and update as appropriate. There are some instructions within the template to help you.
+The QTIWorks Engine (and QTIWorks Engine Manager) finds out how you've set things up via a configuration file called ``qtiworks-deployment.properties``, which you will need to fill in. You will find a template for this under ``qtiworks-engine/default.qtiworks-deployment.properties`` that you should copy and adapt as appropriate. There are some instructions within the template to help you.
 
 ### 7. Create an admin directory for managing QTIWorks Engine
 
-I suggest you create a directory somewhere convenient and put the ``qtiworks-engine-manager.jar`` and your ``qtiworks-deployment.properties`` in there. That will make managing the engine easier.
+I suggest you create a directory somewhere convenient and put the ``qtiworks-engine-manager.jar`` and your ``qtiworks-deployment.properties`` in there. This will make managing the engine easier.
 
 *Note*: I suggest removing the version number from the JAR name as it'll make the instructions below easy to copy and paste.
 
@@ -95,7 +95,7 @@ Tomcat supports a number of ways for deploying webapps. We suggest the following
 
 #### A1. Create a directory to house the running webapp
 
-Create a directory that is readable to the user that the Tomcat server runs as. (It doesn't have to be writable). In here, copy your ``qtiworks-deployment.properties`` file. You might want to copy ``qtiworks-engine-manager.jar`` here too, so this directory could actually be the same as the one you created in step 8 above.
+Create a directory that is readable to the user that the Tomcat server runs as. (It doesn't have to be writable). In here, copy your ``qtiworks-deployment.properties`` file. You might want to copy ``qtiworks-engine-manager.jar`` here too, so this directory could actually be the same as the one you created in step 7 above.
 
 #### A2. Unpack the QTIWorks Engine WAR
 
@@ -123,10 +123,10 @@ If Tomcat is not already running, start it now. It should read the QTIWorks Engi
 Common errors here include:
 
 * The webapp files, the context XML or ``qtiworks-deployment.properties`` are not readable by the Tomcat user. You may have to tweak permissions to fix this.
-* The paths specified in your context XML are wrong. Check the logs.
-* You forgot to put the database driver JDBC in your Tomcat logs directory. This should be made clear in the logs.
+* The paths specified in your context XML are wrong. Check the Tomcat logs.
+* You forgot to put the database driver JDBC in your Tomcat lib directory. This should be made clear in the logs.
 
-The key Tomcat log file will be ``logs/catalina.out`` for "local" Tomcat installations, or somewhere like ``/var/log/tomcat6/catalina.out`` if Tomcat has been installed as a Linux package.
+_Hint_: The key Tomcat log file will be ``logs/catalina.out`` for "local" Tomcat installations, or somewhere like ``/var/log/tomcat6/catalina.out`` if Tomcat has been installed as a Linux package.
 
 #### A5. Updating the webapp
 
