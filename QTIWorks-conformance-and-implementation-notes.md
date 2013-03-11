@@ -182,4 +182,4 @@ This is not supported and there are no plans to add support for this.
 
 QTIWorks includes a full implementation of the MathAssess extensions, implemented by the `qtiworks-mathassess` code module and the helper module `qtiworks-mathassess-glue`. 
 
-The base `qtiworks-jqtiplus` code module includes an API for third parties to write and register their own exceptions. This API is currently subject to change but is reasonably simple.
+The base `qtiworks-jqtiplus` code module includes an API for third parties to write and register their own extensions. This API is now fairly stable and reasonably simple. Documentation about writing extensions shall be added soon.
