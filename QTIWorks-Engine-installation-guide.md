@@ -1,8 +1,6 @@
-## Important note!
+## Before you start: important note!
 
-QTIWorks is still under development and not yet production quality. While you can run and evaluate it now, I recommend *not* using it for real assessment as changes to the database schema and internal data storage structures over the next few work iterations will mean you'll need to run schema migration scripts and occasionally delete old candidate attempt data if you want to ensure that assessments you've previously uploaded continue to work correctly.
-
-I will remove this notice once we are suitably near a 1.0 release with a stable schema.
+QTIWorks is still under development and not yet production quality. While you can install, run and evaluate it now, I recommend *not* using it for real assessment as changes to the database schema and internal data storage structures made over the remaining few work iterations as we approach a 1.0 release will mean that you will need to run schema migration scripts and occasionally purge all candidate attempt data in order to keep the internal data in sync. (I will remove this notice once we are suitably near a 1.0 release with a stable schema.)
 
 ## Installation instructions
 
