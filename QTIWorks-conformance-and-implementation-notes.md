@@ -10,7 +10,7 @@ The `assessmentItem` class is fairly well implemented in QTIWorks right up to th
 
 The `itemSessionControl` class is implemented and there is logic to compute the effective value of this for each particular `assessmentItemRef`. Details about which parts of this are supported in test delivery can be found in Section 11 below.
 
-QTIWorks supports the delivery of a standalone `assessmentItem`, using the notion of an _item delivery_ to configure aspects of the process, which features most concepts from the `itemSessionControl` class (normally only used in test delivery) as well as a number of other options.
+QTIWorks supports the delivery of a standalone `assessmentItem`, using the notion of an _item delivery_ to configure aspects of the process, which features most concepts from the `itemSessionControl` class (normally only used in test delivery) as well as a number of other options. Low level "running" of items is via the ``ItemSessionController`` class in the ``qtiworks-jqtiplus`` module, which is a state machine for manipulating an instance of an ``ItemSessionState``, which represents the current candidate state of a single item.
 
 ### 5. Item Variables
 
