@@ -6,7 +6,7 @@
 
 ## Corner Cases
 
-* The result of `branchRule` is supposed to be the identifier of an item, section or part. In a more complex test with selection (and replacement), there could be zero or multiple possible matches for a given identifier (except in the case of test parts), which makes branching either impossible or ambiguous. Ordering also makes it difficult to ensure that branching will always go forwards.
+* Instances of ``branchRule`` that branch to items or sections are supposed to branch forwards within the current ``testPart``. If the target of the branch is in scope of a ``selection`` or ``ordering``, then it is impossible to guarantee that there will be a viable target to branch to. In QTIWorks, we issue a validation warning to this effect if the branch target is in scope of selection/ordering. At run time, we will attempt to branch to the first matching item/section after the current one within the current testPart. If there is no match, we will issue a runtime warning and effectively skip the branchRule in this case.
 * The `float` and `stringInteraction` classes both define different attributes called `base`, which causes a clash.
 
 ## Suggested spec alterations
