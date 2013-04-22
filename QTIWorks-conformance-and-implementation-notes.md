@@ -1,4 +1,4 @@
-This document summarises QTIWorks' support for (and conformance of) the QTI 2.1 specification. 
+This document summarises QTIWorks' support for (and conformance of) the QTI 2.1 specification.
 
 ## Assessment Test, Section and Item Information Model
 
@@ -102,29 +102,11 @@ Template processing is supported in full, subject to the following notes:
 
 ### 11. Tests
 
-The basic Java information model in `qtiworks-jqtiplus` supports most of the classes in the information model, with the exception of `assessmentSectionRef` (and there are no current plans to support this). There is no support for the (vaguely-defined) extension attributes on the `ordering` and `selection` classes.
+QTIWorks fully supports most of the concepts in this part of the information model. The main omissions are `timeLimits` and `assessmentSectionRef`, and there are no current plans to support these in full. There is also no support for the (vaguely-defined) extension attributes on the `ordering` and `selection` classes. While we have implemented `branchRule` and `preCondition`, we may issue some additional warnings about corner cases that are not documented in the information model.
 
-In terms of the full-scale delivery of tests goes, this work is still under development and feedback. As of 2nd March 2013, we support the full delivery and rendering of the following features:
+Low level "running" of tests is done via the ``TestSessionController`` class in the ``qtiworks-jqtiplus`` module, which is effectively a state machine for mutating an instance of a  ``TestSessionState`` object.
 
-* Support for `assessmentSection`, `selection` and `ordering`
-* All 4 combinations of `submissionMode` and `navigationMode`
-* All options in `itemSessionControl` (except for `allowComment`)
-* Multiple `testPart`s
-* `testFeedback`
-* `preConditions` on `testPart`s
-
-When delivering tests containing one `testPart`, the sole `testPart` is entered immediately when the test is started, and the overall test feedback is combined with the `testPart` feedback and shown immediately when the `testPart` is ended. For tests with multiple `testParts`, we provide an explicit test entry page, and show the overall test feedback separately once the final `testPart` has been exited.
-
-We soon expect to support:
-
-* `preCondition`s elsewhere (which will of course only work in linear/individual mode).
-* A restricted subset of `branchRule`. (There are unresolved corner cases when mixing this with selection and ordering. We will also of course only support linear/individual mode).
-
-We currently have no plans to implement:
-
-* `timeLimits`
-* candidate comments
-* `assessmentSectionRef`
+In terms of full delivery of a test via the QTIWorks Engine, we adopt a few sensible navigational conventions when handling tests containing multiple `testPart`s. When delivering tests containing one `testPart`, the sole `testPart` is entered immediately when the test is started, and the overall test feedback is combined with the `testPart` feedback and shown immediately when the `testPart` is ended. For tests with multiple `testParts`, we provide an explicit test entry page, and show the overall test feedback separately once the final `testPart` has been exited.
 
 ### 12. Outcome Processing
 
