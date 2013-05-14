@@ -17,6 +17,7 @@ If you are using QTIWorks to manage and run assessments, either via an explicit 
 * All assessments you have uploaded.
 * All supporting data you have created, such as deliveries and delivery settings.
 * Information about all candidate sessions that have been launched on your assessments.
+* Any LTI consumer keys and shared secrets created to support your LTI connections.
 
 You can delete any of your assessments and candidate session data at any time. Deletion of this data is permanent within the system, though old data may be stored in the offline backups of the institution hosting QTIWorks.
 
