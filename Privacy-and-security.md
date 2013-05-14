@@ -1,6 +1,6 @@
 ##  For candidates being assessed using QTIWorks
 
-If you are a candidate on an assessment being run by QTIWorks, then QTIWorks will store the following pieces of information about you:
+If you are a candidate on an assessment being delivered by QTIWorks, then QTIWorks will store the following pieces of information about you:
 
 * Your name and email address (if this information is sent by the VLE calling QTIWorks).
 * Other data sent by your VLE when launching your assessment(s), such as the name and version of your VLE.
