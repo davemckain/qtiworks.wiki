@@ -11,7 +11,7 @@ This information is only made visible to the instructor(s) who have set your ass
 
 Instructors are expected to use this data purely for recording and analytical purposes. Instructors are expected and encouraged to delete this data from QTIWorks once it is no longer required.
 
-System administrators may use the data sent by your VLE to help diagnose issues with the link between QTIWorks and your VLE. System administrators are expected to delete this data after a short time (1 week)
+System administrators may use the data sent by your VLE to help diagnose issues with the link between QTIWorks and your VLE. System administrators are expected to delete this data after a short time (e.g. 1 week).
 
 QTIWorks does not store browser "cookies" when you are accessing it as an assessment candidate.
 
