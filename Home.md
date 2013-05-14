@@ -2,7 +2,9 @@
 
 ## Product information
 
-Coming soon...
+More coming soon...
+
+* [[Privacy and security]]
 
 ## QTI conformance and implementation notes
 
