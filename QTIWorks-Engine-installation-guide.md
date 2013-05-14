@@ -4,7 +4,14 @@ QTIWorks is still under development and not yet production quality. While you ca
 
 ## Installation instructions
 
-### 0. Requirements
+### 0.1. Security and privacy considerations
+
+If you are installing an instance of QTIWorks that will be used for "real" assessments, then you must think of the following privacy and security issues at all times:
+
+* You _SHOULD_ make the QTIWorks webapp run over HTTPS rather than plain HTTP. If you do not do this, some LTI functionality will not be available, and LTI data and passwords will be sent over the network in unencrypted form.
+* You _MUST_ ensure that the QTIWorks database and file store are only accessible to trusted people. This data can include the names, email addresses, progress and results of all instructor users and assessment candidates, so needs to be secured appropriately. You should ensure that any backups of this data are also secured in an appropriate fashion.
+
+### 0.2. Requirements
 
 To run and administer the QTIWorks Engine web application, you will need:
 
@@ -19,7 +26,7 @@ If you want to support the MathAssess QTI extensions then you will also need to 
 
 * [Maxima](http://maxima.sourceforge.net/), version 5.20.0 or higher.
 
-We recommend putting your servlet container "behind" a standard web server or web proxy server, such as Apache or Squid.
+We _strongly_ recommend putting your servlet container "behind" a standard web server or web proxy server, such as Apache or Squid. As stated above, we also _very strongly_ recommend making QTIWorks accessible over HTTPS only.
 
 ### 1. Obtain the QTIWorks Engine binaries
 
@@ -49,11 +56,13 @@ You need to copy the JDBC driver you downloaded above into the location your ser
 
 Choose or create the directory where the QTIWorks Engine will store its files. You will need to ensure that this directory is fully readable, accessible and writable by the process that your servlet container runs under. You may need to use some kind of combination of permissions and/or access control lists (ACLs), and this may require you asking your local IT support.
 
-We strongly recommend that you use local disk space for this, rather than networked filesystems.
+We strongly recommend that you use local disk space for this, rather than networked filesystems. You should also ensure that this data store is kept suitably secure.
 
 ### 5. Create the QTIWorks Engine database
 
 You will need to create a new database (in PostgreSQL or MySQL terminology) within your database server for QTIWorks Engine. You may need to ask your local IT support or database administrator to do this for you. Regardless of whether you or someone else creates your database, you will need to know the name of the database, the username/password you connect with (or equivalent), the host and/or port the database server is accessed at (if appropriate) and any other connection parameters that may be required.
+
+You must ensure that this database is kept suitably secure.
 
 ### 6. Create a ``qtiworks-deployment.properties`` configuration
 
