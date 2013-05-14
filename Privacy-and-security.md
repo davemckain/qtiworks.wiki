@@ -10,12 +10,12 @@ This information is made visible to the instructor(s) who have set your assessme
 
 ## For QTIWorks instructors
 
-If you are using QTIWorks to manage and run assessments, either via an explicit login or via an LTI link, then QTIWorks will record the following pieces of information about you:
+If you are using QTIWorks to manage and run assessments, either via an explicit login or via an LTI link, then QTIWorks will record the following pieces of information about/for you:
 
 * Your name and email address (unless you are accessing QTIWorks via an LTI link from a VLE that does not send this information).
 * A salted SHA1 hash of your QTIWorks password (if you are accessing QTIWorks by an explicit login, rather than an LTI link). Your unencrypted password is never stored by QTIWorks, but is passed to QTIWorks during the login process. QTIWorks installations are expected to use HTTPS, so passwords will never be sent in unencrypted form over the network.
 * All assessments you have uploaded.
-* All supporting data you have created, such as deliveries, delivery settings.
+* All supporting data you have created, such as deliveries and delivery settings.
 * Information about all candidate sessions that have been launched on your assessments.
 
 You can delete any of your assessments and candidate session data at any time. Deletion of this data is permanent within the system, though old data may be stored in the offline backups of the institution hosting QTIWorks.
