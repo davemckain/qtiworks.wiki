@@ -2,11 +2,18 @@
 
 If you are a candidate on an assessment being run by QTIWorks, then QTIWorks will store the following pieces of information about you:
 
-* Your progress through your assessment(s)
-* The result(s) of your assessment(s)
 * Your name and email address (if this information is sent by the VLE calling QTIWorks).
+* Other data sent by your VLE when launching your assessment(s), such as the name and version of your VLE.
+* Your progress through your assessment(s).
+* The result(s) of your assessment(s).
 
-This information is made visible to the instructor(s) who have set your assessment(s), and the QTIWorks system administrators. Instructors are expected to delete this data once it is no longer required.
+This information is only made visible to the instructor(s) who have set your assessment(s), and the QTIWorks system administrators. QTIWorks does not make this data available to any other system.
+
+Instructors are expected to use this data purely for recording and analytical purposes. Instructors are expected and encouraged to delete this data from QTIWorks once it is no longer required.
+
+System administrators may use the data sent by your VLE to help diagnose issues with the link between QTIWorks and your VLE. System administrators are expected to delete this data after a short time (1 week)
+
+QTIWorks does not store browser "cookies" when you are accessing it as an assessment candidate.
 
 ## For QTIWorks instructors
 
