@@ -18,7 +18,7 @@ If you are using QTIWorks to manage and run assessments, either via an explicit 
 * All supporting data you have created, such as deliveries, delivery settings.
 * Information about all candidate sessions that have been launched on your assessments.
 
-You can delete any of your assessments and candidate session data at any time. Deletion of this data is permanent within the system, though old data may be stored in offline backups.
+You can delete any of your assessments and candidate session data at any time. Deletion of this data is permanent within the system, though old data may be stored in the offline backups of the institution hosting QTIWorks.
 
 Please read the 'for candidates...' section to find out what data is stored about your candidates (students) when they do your assessments. You are recommended to delete old candidate data once it is no longer required.
 
