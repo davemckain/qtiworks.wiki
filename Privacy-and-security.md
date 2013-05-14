@@ -9,7 +9,7 @@ If you are a candidate on an assessment being delivered by QTIWorks, then QTIWor
 
 This information is only made visible to the instructor(s) who have set your assessment(s), and the QTIWorks system administrators. QTIWorks does not make this data available to any other system. QTIWorks systems are expected to run over encrypted connections, so any personal data passed by your VLE will be encrypted while in transit through the internet.
 
-Instructors are expected to use this data purely for recording and analytical purposes. Instructors are expected and encouraged to delete this data from QTIWorks once it is no longer required.
+Instructors are expected to use your data purely for recording, educational and analytical purposes. Instructors are expected and encouraged to export and delete this data from QTIWorks once it is no longer required.
 
 System administrators may use the data sent by your VLE to help diagnose issues with the link between QTIWorks and your VLE. System administrators are expected to delete this data after a short time (e.g. 1 week).
 
