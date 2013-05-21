@@ -34,7 +34,7 @@ QTIWorks uses a cookie to remember who you are once you have logged in. This coo
 
 ## For anonymous users
 
-If you use any of the public demo features offered by QTIWorks, such as the sample assessments, the QTI validator, and the quick upload and run feature, then QTIWorks has to temporarily store some data to make all of this work for you. This data comprises:
+If you use any of the public demo features offered by QTIWorks, such as the sample assessments, the QTI validator or the quick upload and run feature, then QTIWorks will have to temporarily store some data to make all of this work for you. This data comprises:
 
 * Any assessments you upload to run or validate
 * Your progress through any assessments you run.
