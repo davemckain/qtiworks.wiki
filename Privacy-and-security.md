@@ -39,4 +39,4 @@ If you use any of the public demo features offered by QTIWorks, such as the samp
 * Any assessments you upload to run or validate
 * Your progress through any assessments you run.
 
-This data is deleted from the system approximately 24 hours after its last access. QTIWorks does not store (or indeed know about or ask for) any of your personal details, and it simply uses a randomly-generated string to match you to your data. This string is passed around in a browser cookie, which expires a few hours after you last use it.
+This data is deleted from the system approximately 24 hours after its last access. QTIWorks does not store (or indeed know about or ask for) any of your personal details, and it simply uses a randomly-generated string of letters and numbers to match you to your data. This string is passed around in a browser cookie, which expires a few hours after you last use it.
