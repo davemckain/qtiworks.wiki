@@ -48,7 +48,7 @@ This is fully implemented, subject to the following notes and clarifications:
 MathML is supported subject to the following notes:
 
 * The only validation performed on MathML is schema validation.
-* Rendering of content MathML is not currently supported. We will most likely use the simplest implementation, which is to perform a Content MathML to Presentation MathML transform. This works OK but provides no control over notations used. The results should be acceptable in UK contexts.
+* QTIWorks implements a more relaxed version of 6.3.1, allowing outcome and response variables to be substituted within MathML as well.
 
 #### 6.4. Variable Content
 
