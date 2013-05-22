@@ -154,7 +154,7 @@ This is not supported and we have no plans to add support for this for the time 
 
 ## Results Reporting
 
-The model for this is largely complete but needs some further work.
+This is implemented acceptably.
 
 ## Meta-data and Usage Data
 
