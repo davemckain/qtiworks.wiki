@@ -8,7 +8,7 @@ The discussion in this section follows the chapters of the QTI 2.1 "Assessment T
 
 The `assessmentItem` class is fairly well implemented in QTIWorks right up to the level of rendering and delivery.
 
-The `itemSessionControl` class is implemented and there is logic to compute the effective value of this for each particular `assessmentItemRef`. Details about which parts of this are supported in test delivery can be found in Section 11 below.
+The `itemSessionControl` class is also implemented fully.
 
 QTIWorks supports the delivery of a standalone `assessmentItem`, using the notion of an _item delivery_ to configure aspects of the process, which features most concepts from the `itemSessionControl` class (normally only used in test delivery) as well as a number of other options. Low level "running" of items is via the ``ItemSessionController`` class in the ``qtiworks-jqtiplus`` module, which is a state machine for manipulating an instance of an ``ItemSessionState``, which represents the current candidate state of a single item.
 
@@ -60,7 +60,7 @@ This is supported subject to the following notes:
 
 #### 6.5. Formatting Items With Stylesheets
 
-The `stylesheet` class is implemented but only supported at item level as far as rendering goes. There are currently no plans to support it within individual blocks (e.g. `rubricBlock`)
+The `stylesheet` class is implemented but only the immediate `stylesheet` child of an `assessmentItem` is used during rendering. There are currently no plans to support styles declared in `stylesheet`s within individual blocks (e.g. `rubricBlock`)
 
 ### 7. Interactions
 
@@ -102,7 +102,11 @@ Template processing is supported in full, subject to the following notes:
 
 ### 11. Tests
 
-QTIWorks fully supports most of the concepts in this part of the information model. The main omissions are `timeLimits` and `assessmentSectionRef`, and there are no current plans to support these in full. There is also no support for the (vaguely-defined) extension attributes on the `ordering` and `selection` classes. While we have implemented `branchRule` and `preCondition`, we may issue some additional warnings about corner cases that are not documented in the information model.
+QTIWork supports most of the concepts in this part of the information model, subject to the following notes:
+* The `timeLimit` concept is supported in JQTI+ but not used (or enforced) anywhere in the QTIWorks delivery engine. There are no current plans to support this as it would require some refactoring and redesign to the delivery engine.
+* The `assessmentSectionRef` class is not implemented, and there are no current plans to support this. 
+* There is also no support for the (vaguely-defined) extension attributes on the `ordering` and `selection` classes. 
+* While we have implemented `branchRule` and `preCondition`, we may issue some additional warnings about corner cases that are not documented in the information model.
 
 Low level "running" of tests is done via the ``TestSessionController`` class in the ``qtiworks-jqtiplus`` module, which is effectively a state machine for mutating an instance of a  ``TestSessionState`` object.
 
@@ -132,7 +136,7 @@ All expressions (with the exception of those used in tests only) have been fully
 Further notes on specific expressions:
 
 * `anyN`: If either `min` or `max` is a variable reference that evaluates to NULL, then any NULLs are replaced with the integer 0 and a runtime warning will be recorded.
-* `randomInteger`: If `min` is a variable reference that evaluates to NULL then it will be replaced with 0 and a runtime warning will be recorded. Likewise, if `max` evaluates to NULL then it is replaced with the resulting value of `min` plus 1; if `step` evaluates to NULL then it is replaced with 1. Runtime warnings will be recorded in all of these cases.
+* `randomInteger` & `randomFloat`: If `min` is a variable reference that evaluates to NULL then it will be replaced with 0 and a runtime warning will be recorded. Likewise, if `max` evaluates to NULL then it is replaced with the resulting value of `min` plus 1; if `step` evaluates to NULL then it is replaced with 1. Runtime warnings will be recorded in all of these cases.
 * `randomFloat`: If `min` is a variable reference that evaluates to NULL then it will be replaced with 0 and a runtime warning will be recorded. Likewise, if `max` evaluates to NULL then it is replaced with the resulting value of `min` plus 1. If the resulting value of `min` is greater than `max` then NULL is returned. Runtime warnings will be recorded in all of these cases.
 * `index`: If `n` is a variable reference and evaluates to NULL or an integer outside the bounds of the container, then NULL is returned and a runtime warning will be recorded.
 * `repeat`: If `numberRepeats` is a variable reference that evaluates to NULL or an integer less than 1, then NULL is returned and a runtime warning will be recorded.
@@ -146,7 +150,7 @@ The `include` class has never been implemented and we currently have no plans to
 
 ### 17. Basic Data Types
 
-All data types are supported, with the exception of `string256` which is silently treated as a `string`. Care should be taken by clients using the `qtiworks-jqtiplus` module to ensure that `string256` is suitably limited if the results are going to be serialized to XML in order for it to be valid.
+All data types are supported, with the exception of `string256` which is silently treated as a `string`. Care should be therefore taken by software using the `qtiworks-jqtiplus` module to ensure that `string256` is suitably limited if the results are going to be serialized to XML in order to ensure that this XML is schema valid.
 
 ### 18. Accessible Portable Item Protocol
 
