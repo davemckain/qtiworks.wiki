@@ -1,5 +1,7 @@
 ## Before you start: important note!
 
+**FIXME: REMOVE THIS PARAGRAPH WHEN 1.0.0 COMES OUT!**
+
 QTIWorks is still under development and not yet production quality. While you can install, run and evaluate it now, I recommend *not* using it for real assessment as changes to the database schema and internal data storage structures made over the remaining few work iterations as we approach a 1.0 release will mean that you will need to run schema migration scripts and occasionally purge all candidate attempt data in order to keep the internal data in sync. (I will remove this notice once we are suitably near a 1.0 release with a stable schema.)
 
 ## Installation instructions
@@ -11,7 +13,11 @@ If you are installing an instance of QTIWorks that will be used for "real" asses
 * You _SHOULD_ make the QTIWorks webapp run over HTTPS rather than plain HTTP. If you do not do this, some LTI functionality will not be available, and LTI data and passwords will be sent over the network in unencrypted form.
 * You _MUST_ ensure that the QTIWorks database and file store are only accessible to trusted people. This data can include the names, email addresses, progress and results of all instructor users and assessment candidates, so needs to be secured appropriately. You should ensure that any backups of this data are also secured in an appropriate fashion.
 
-### 0.2. Requirements
+### 0.2. Integration Requirements
+
+In order to use QTIWorks for "real" assessment, you will need to connect it to a (Basic) LTI 1.1 Tool Consumer. Examples of such systems include Blackboard Learn and Moodle. This usually has to be done by whomever administers or manages these systems, so you will probably need to speak to someone to arrange this for you.
+
+### 0.3. Technical Requirements
 
 To run and administer the QTIWorks Engine web application, you will need:
 
@@ -29,7 +35,7 @@ We _strongly_ recommend putting your servlet container "behind" a standard web s
 
 ### 1. Obtain the QTIWorks Engine binaries
 
-*Note*: We will make binaries available for download once we get nearer a final 1.0 release. In the mean time, please consult [[Building QTIWorks from source]] to build from source.
+**Note**: We will make binaries available for download once we get nearer a final 1.0 release. In the mean time, please consult [[Building QTIWorks from source]] to build from source.
 
 You will need the following binaries:
 
