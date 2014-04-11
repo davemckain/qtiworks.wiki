@@ -97,7 +97,7 @@ A suggested method for doing this with Tomcat is outlined in Appendix A below.
 
 ### 10. Run and test the webapp
 
-Once deployed, you should be able to access and run QTIWorks. The bootstrap process above will have loaded in the sample items and you should be able to use the public demos. You may now want to create some user accounts, which can also be done using the ``qtiworks-engine-manager.jar``.
+Once deployed, you should be able to access and run QTIWorks. The bootstrap process above will have loaded in the sample items and you should be able to use the public demos. You may now want to create some user accounts, which can also be done using the ``qtiworks-engine-manager.jar``. See [[QTIWorks Engine management]] for details.
 
 ## Appendices
 
