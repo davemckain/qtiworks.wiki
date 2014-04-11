@@ -14,6 +14,7 @@ More coming soon...
 ## QTIWorks Engine installation & administration
 
 * [[QTIWorks Engine installation guide]]
+* [[QTIWorks Engine management]]
 
 ## QTIWorks for developers
 
