@@ -151,7 +151,7 @@ If you followed the recipe outlined in Appendix A, then your ``qtiworks.xml`` wo
 </Context>
 ```
 Here is an example logging configuration. This logs certain key things to separate files, which can be useful.
-```
+```xml
 <configuration debug="false">
 
   <!-- Create basic appender sending messages to STDOUT -->

@@ -13,7 +13,7 @@ Instructors are expected to use your data purely for recording, educational and 
 
 System administrators may use the data sent by your VLE to help identify and diagnose issues with the link between QTIWorks and your VLE. System administrators are expected to delete this data after a short time (e.g. 1-2 weeks).
 
-QTIWorks does not store browser "cookies" when you are accessing it as an assessment candidate.
+QTIWorks uses browser "cookies" to restrict access to the tests you launch.
 
 ## For QTIWorks instructors
 
