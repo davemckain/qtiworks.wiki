@@ -29,7 +29,7 @@ This (re)bootstraps the QTIWorks database and file store. Use this during initia
 
 ### importUsers \<userFile.csv\>
 
-This creates accounts for _system instructor_ users. This is only useful if you are not using QTIWorks with an LTI tool consumer. The users to import should be a CSV file as follows:
+This creates accounts for _system instructor_ users. This is only useful if you are not using QTIWorks with an LTI tool consumer. The users for importing should be specified CSV file as follows:
 
 ```csv
 loginName,firstName,lastName,emailAddress,password
