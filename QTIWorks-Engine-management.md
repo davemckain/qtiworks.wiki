@@ -55,3 +55,34 @@ This (re)imports the bundled sample assessments into the system. Use this only i
 ### updateSamples
 
 This is similar to importSamples, except that it is less destructive about existing data. Again, you will only want this if you are showcasing public samples.
+
+### registerLtiDomain \<consumerKey\> (\<sharedSecret\>)
+
+This registers a new LTI tool consumer, using the provided consumer key and shared secret. (The shared secret parameter is optional; a secret will be generated for you and if this is not explicitly provided.)
+
+We suggest uses the domain name of your LTI tool consumer as a basis for your consumer key. 
+
+### importLtiDOmains \<ltiDomainsCsv.csv\>
+
+This imports LTI tool consumer registrations from a CSV file. The file should have the following format:
+
+```csv
+consumerKey,sharedSecret
+...
+```
+
+See the *registerLtiDomain* action for details about the consumer key and shared secret. (Note: the shared secrets MUST be explicitly included when importing from CSV.)
+
+Any consumer keys in the CSV file that have already been registered will be skipped.
+
+### exportLtiDomains
+
+Exports the list of registered LTI tool consumers as a CSV file. This file has the same format as that used in *importLtiDomains*, so can be used to reimport or update the data at a later time.
+
+### runMaintenanceJobs
+
+This invokes the QTIWorks Engine maintenance tasks. These normally run periodically so there shouldn't usually be any need to invoke this explicitly.
+
+### sendQueuedLtiOutcomes
+
+Attempts to send any pending LTI outcome data back to the relevant Tool Consumers. This is normally run periodically so there shouldn't been any need to invoke this explicitly. (It can however be useful for developers trying to debug LTI outcomes on certain Tool Consumers.)
