@@ -36,6 +36,8 @@ loginName,firstName,lastName,emailAddress,password
 ...
 ```
 
+Lines whose loginName corresponds to an existing user will be skipped.
+
 ### editUserPassword \<loginName\> \<password\>
 
 This changes the password of an existing _system instructor_ user with the given ``loginName``.
@@ -58,13 +60,14 @@ This is similar to importSamples, except that it is less destructive about exist
 
 ### registerLtiDomain \<consumerKey\> (\<sharedSecret\>)
 
-This registers a new LTI tool consumer, using the provided consumer key and shared secret. (The shared secret parameter is optional; a secret will be generated for you and if this is not explicitly provided.)
+This registers a new LTI Tool Consumer (TC) domain, using the provided consumer key and shared secret.
 
-We suggest uses the domain name of your LTI tool consumer as a basis for your consumer key. 
+* We suggest uses the domain name of your LTI tool consumer as a basis for your consumer key.
+* The shared secret parameter is optional; a secret will be generated for you and if this is not explicitly provided.
 
-### importLtiDOmains \<ltiDomainsCsv.csv\>
+### importLtiDomains \<ltiDomainsCsv.csv\>
 
-This imports LTI tool consumer registrations from a CSV file. The file should have the following format:
+This imports LTI tool Consumer Domain registrations from a CSV file. The file should have the following format:
 
 ```csv
 consumerKey,sharedSecret
