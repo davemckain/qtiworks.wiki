@@ -88,4 +88,4 @@ This invokes the QTIWorks Engine maintenance tasks. These normally run periodica
 
 ### sendQueuedLtiOutcomes
 
-Attempts to send any pending LTI outcome data back to the relevant Tool Consumers. This is normally run periodically so there shouldn't been any need to invoke this explicitly. (It can however be useful for developers trying to debug LTI outcomes on certain Tool Consumers.)
+Attempts to send any pending LTI outcome data back to the corresponding Tool Consumers. This is normally run periodically so there shouldn't been any need to invoke this explicitly. (It can however be useful for developers trying to debug LTI outcomes on certain Tool Consumers.)
