@@ -29,14 +29,14 @@ This (re)bootstraps the QTIWorks database and file store. Use this during initia
 
 ### importUsers \<userFile.csv\>
 
-This creates accounts for _system instructor_ users. This is only useful if you are not using QTIWorks with an LTI tool consumer. The users for importing should be specified CSV file as follows:
+This creates accounts for _system instructor_ users. This is only useful if you are not using QTIWorks with an LTI tool consumer. The users to be created should be specified in your CSV file as follows:
 
 ```csv
 loginName,firstName,lastName,emailAddress,password
 ...
 ```
 
-Lines whose loginName corresponds to an existing user will be skipped.
+Any lines whose loginName corresponds to an existing user will be skipped.
 
 ### editUserPassword \<loginName\> \<password\>
 
@@ -44,11 +44,11 @@ This changes the password of an existing _system instructor_ user with the given
 
 ### resetUsers \<loginNameOrUid\> ...
 
-This resets the accounts for the given users by deleting all data associated with them. Pass a list of loginNames and/or internal UIDs (which you can find in the database).
+This resets the accounts for the given users by deleting all data associated with them. Pass a list of loginNames and/or internal user IDs (which you can find in the database).
 
 ### deleteUsers \<loginNameOrUid\> ...
 
-This delete users from the system, plus all data associated with them. Pass a list of loginNames and/or internal UIDs (which you can find in the database).
+This delete users from the system, plus all data associated with them. Pass a list of loginNames and/or internal user IDs (which you can find in the database).
 
 ### importSamples
 
@@ -56,18 +56,18 @@ This (re)imports the bundled sample assessments into the system. Use this only i
 
 ### updateSamples
 
-This is similar to importSamples, except that it is less destructive about existing data. Again, you will only want this if you are showcasing public samples.
+This is similar to importSamples, except that it is less destructive about existing data. Again, you will only want this if you are showcasing the public samples.
 
 ### registerLtiDomain \<consumerKey\> (\<sharedSecret\>)
 
-This registers a new LTI Tool Consumer (TC) domain, using the provided consumer key and shared secret.
+This registers a new LTI Tool Consumer (TC), using the provided consumer key and shared secret.
 
-* We suggest uses the domain name of your LTI tool consumer as a basis for your consumer key.
-* The shared secret parameter is optional; a secret will be generated for you and if this is not explicitly provided.
+* We suggest uses the domain name of your LTI Tool Consumer as a basis for your consumer key.
+* The shared secret parameter is optional; a secret will be generated for you and output back to you if this is not explicitly provided.
 
 ### importLtiDomains \<ltiDomainsCsv.csv\>
 
-This imports LTI tool Consumer Domain registrations from a CSV file. The file should have the following format:
+This imports LTI Tool Consumer registrations from a CSV file. The file should have the following format:
 
 ```csv
 consumerKey,sharedSecret
@@ -76,11 +76,11 @@ consumerKey,sharedSecret
 
 See the *registerLtiDomain* action for details about the consumer key and shared secret. (Note: the shared secrets MUST be explicitly included when importing from CSV.)
 
-Any consumer keys in the CSV file that have already been registered will be skipped.
+Any consumer keys listed in the CSV file that have already been registered will be skipped.
 
 ### exportLtiDomains
 
-Exports the list of registered LTI tool consumers as a CSV file. This file has the same format as that used in *importLtiDomains*, so can be used to reimport or update the data at a later time.
+Exports the list of registered LTI Tool Consumers as a CSV file. This file has the same format as that used in *importLtiDomains*, so can be used to reimport or update the data at a later time.
 
 ### runMaintenanceJobs
 
