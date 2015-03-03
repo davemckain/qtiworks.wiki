@@ -32,11 +32,13 @@ This (re)bootstraps the QTIWorks database and file store. Use this during initia
 This creates accounts for _system instructor_ users. This is only useful if you are not using QTIWorks with an LTI tool consumer. The users to be created should be specified in your CSV file as follows:
 
 ```csv
-loginName,firstName,lastName,emailAddress,password
+loginName,firstName,lastName,emailAddress,password(,systemAdmin?)
 ...
 ```
 
-Any lines whose loginName corresponds to an existing user will be skipped.
+Any lines whose ``loginName`` corresponds to an existing user will be skipped.
+
+The final ``systemAdmin`` field is optional. If present, it should be ``t`` for true or ``f`` for false. (Note however that this flag is not presently used!)
 
 ### editUserPassword \<loginName\> \<password\>
 
