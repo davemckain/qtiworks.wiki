@@ -10,7 +10,7 @@ QTIWorks is still under development and not yet production quality. While you ca
 
 If you are installing an instance of QTIWorks that will be used for "real" assessments, then you must think of the following privacy and security issues at all times:
 
-* You _SHOULD_ make the QTIWorks webapp run over HTTPS rather than plain HTTP. If you do not do this, some LTI functionality will not be available, and LTI data and passwords will be sent over the network in unencrypted form.
+* You _SHOULD_ make the QTIWorks webapp run over HTTPS rather than plain HTTP. If you do not do this, some LTI functionality will not be available, and sensititve information such as LTI data and system passwords will be sent over the network in unencrypted form.
 * You _MUST_ ensure that the QTIWorks database and file store are only accessible to trusted people. This data can include the names, email addresses, progress and results of all instructor users and assessment candidates, so needs to be secured appropriately. You should ensure that any backups of this data are also secured in an appropriate fashion.
 
 ### 0.2. Integration Requirements
