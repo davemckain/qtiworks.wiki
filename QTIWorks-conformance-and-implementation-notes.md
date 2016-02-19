@@ -69,7 +69,6 @@ All interactions are supported, though a few are not implemented (as far as deli
 * The `orientation` attribute is not implemented anywhere yet.
 * The `placeholderText` attribute of `stringInteraction` is never used in rendering.
 * The `textFormat` atribute of `extendedTextInteraction` is never used in rendering.
-* The `fixed` attribute of `orderInteraction` is never used in rendering.
 * Various `min` attributes are fully supported but never form part of the candidate's interactions with the resulting entry widget while interacting: `associationInteraction`, `hotspotInteraction`, `matchInteraction`, `selectPointInteraction`.
 * The new `minAssociates` attribute of `graphicAssocationInteraction` is not currently implemented at all.
 * Neither `mediaInteraction` and `drawingInteraction` are supported at the rendering & delivery layer (i.e. within the `qtiworks-engine` code module) and there are currently no plans to implement these. Volunteers for adding functionality for these are welcome!
