@@ -9,7 +9,7 @@ More coming soon...
 ## QTI conformance and implementation notes
 
 * [[QTIWorks conformance and implementation notes]]
-* [[QTI spec & schema feedback, issues and errors]]
+* [[QTI spec and schema feedback, issues and errors]]
 
 ## QTIWorks Engine installation & administration
 
