@@ -1,10 +1,6 @@
-(Work in progress... please be patient!)
+## Privacy & security
 
-## Product information
-
-More coming soon...
-
-* [[Privacy and security]]
+* [[QTIWorks privacy, security and cookies]]
 
 ## QTI conformance and implementation notes
 
